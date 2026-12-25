@@ -277,7 +277,7 @@ or provide personalized investment advice.
 
 **Carl Chu**
 
-Electrical Engineering undergraduate  
+Electrical Engineering undergraduate
 University of California, San Diego
 
 BorderWise was inspired by firsthand experience
@@ -295,4 +295,3 @@ understandable, measurable and manageable.
 **Understand your exposure.
 Anticipate funding gaps.
 Evaluate your options.**
-
