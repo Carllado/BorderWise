@@ -543,11 +543,11 @@ def render_customer_lab():
         f"{row['strategy_advance_days']} days"
     )
 
-    if row["residual_risk_probability"] >= 1 - 1e-9:
+    if row["structural_assessment"]["structural_deficit"]:
 
         st.error(
-            "Structural funding vulnerability remains "
-            "even after neutralizing modeled uncertainty. "
+            "Aggregate resources are insufficient "
+            "under the optimistic neutral funding assessment. "
             "The current interventions are insufficient. "
             "Additional funding or affordability "
             "alternatives require evaluation."

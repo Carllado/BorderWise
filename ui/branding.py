@@ -249,6 +249,13 @@ def render_feature_guide():
             "investment returns and economic break-even thresholds."
         )
 
+    with st.container(border=True):
+        st.markdown("**07 | Capital Optimization Intelligence**")
+        st.caption(
+            "Balance accessible liquidity, external funding, "
+            "transfer timing and household financial reserves."
+        )
+
     st.caption(
         "Select a module using the sidebar navigation."
     )

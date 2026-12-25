@@ -1,5 +1,5 @@
 """
-BorderWise V10.4
+BorderWise V11.4
 Cross-border financial intelligence platform.
 """
 
@@ -27,6 +27,7 @@ from data.demo_profiles import taiwan_student
 from ui.risk_intelligence import render_risk_intelligence
 from ui.macro_intelligence import render_macro_intelligence
 from ui.education_intelligence import render_education_intelligence
+from ui.capital_intelligence import render_capital_intelligence
 from ui.decision_intelligence import render_decision_intelligence
 from ui.branding import (
     render_sidebar_brand,
@@ -104,6 +105,7 @@ with st.sidebar:
             "Decision Intelligence",
             "Macroeconomic Intelligence",
             "Education Investment Intelligence",
+            "Capital Optimization Intelligence",
             "Methodology"
         ]
     )
@@ -845,6 +847,31 @@ elif page == "Education Investment Intelligence":
     render_education_intelligence()
 
 
+elif page == "Capital Optimization Intelligence":
+
+    simulation_events = [
+        replace(
+            event,
+            exchange_rate=exchange_rate,
+            markup_pct=markup,
+            fixed_fee=fixed_fee
+        )
+        if event.kind == "transfer"
+        else event
+        for event in taiwan_student()["events"]
+    ]
+
+    render_capital_intelligence(
+        initial_home,
+        initial_usd,
+        simulation_events,
+        exchange_rate,
+        currency,
+        markup,
+        fixed_fee
+    )
+
+
 elif page == "Methodology":
 
     st.title("Methodology and transparency")
@@ -999,12 +1026,37 @@ These thresholds are conditional on model assumptions,
 not affordability or borrowing recommendations.
     """)
 
+    st.subheader("Capital optimization intelligence")
+
+    st.markdown("""
+**M20 | Capital allocation accounting**
+
+Separates internal currency conversion from external
+funding, preserving capital accounting and transfer fees.
+
+**M21 | Constrained capital optimization**
+
+Evaluates discrete allocations under immediate capital
+constraints, financial risk targets and reserve exposure.
+Identifies non-dominated strategies and the minimum
+external funding among qualifying evaluated allocations.
+
+**M22 | Customer capital optimization laboratory**
+
+Evaluates six synthetic households across 576 candidate
+allocations, reporting 576,000 modeled trajectories
+using 1,000 simulations per candidate and seed 42.
+
+Observed probabilities are conditional model estimates.
+Grid search does not guarantee a global optimum.
+    """)
+
     st.subheader("Engineering validation")
 
     st.write(
-        "The V10.3 education investment engine checkpoint "
-        "passed 423 automated tests during local development. "
-        "V10.4 integrates its interactive dashboard."
+        "The V11.3 capital optimization checkpoint passed "
+        "520 automated tests during local development. "
+        "V11.4 integrates its interactive dashboard."
     )
 
     st.subheader("Model limitations")
@@ -1034,6 +1086,6 @@ not affordability or borrowing recommendations.
 st.divider()
 
 st.caption(
-    "BorderWise V10.4 | Global FinTech Challenge 2026 "
+    "BorderWise V11.4 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )
