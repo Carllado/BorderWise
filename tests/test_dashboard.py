@@ -1,9 +1,10 @@
+from pathlib import Path
 from streamlit.testing.v1 import AppTest
 
 
 def launch_app():
     app = AppTest.from_file(
-        "app.py",
+        Path(__file__).resolve().parents[1] / "app.py",
         default_timeout=30
     )
 
