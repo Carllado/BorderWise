@@ -1,5 +1,5 @@
 """
-BorderWise V3.0
+BorderWise V4.0
 Cross-border financial intelligence platform.
 """
 
@@ -24,6 +24,7 @@ from engine.cashflow import (
 )
 
 from data.demo_profiles import taiwan_student
+from ui.risk_intelligence import render_risk_intelligence
 
 
 # --------------------------------------------------
@@ -91,6 +92,7 @@ with st.sidebar:
             "Overview",
             "Currency Risk Lab",
             "Cash Flow Planner",
+            "Risk Intelligence",
             "Methodology"
         ]
     )
@@ -750,6 +752,28 @@ elif page == "Cash Flow Planner":
 # PAGE 4: METHODOLOGY
 # --------------------------------------------------
 
+elif page == "Risk Intelligence":
+
+    simulation_events = [
+        replace(
+            event,
+            exchange_rate=exchange_rate,
+            markup_pct=markup,
+            fixed_fee=fixed_fee
+        )
+        if event.kind == "transfer"
+        else event
+        for event in taiwan_student()["events"]
+    ]
+
+    render_risk_intelligence(
+        initial_home,
+        initial_usd,
+        simulation_events,
+        currency
+    )
+
+
 elif page == "Methodology":
 
     st.title("Methodology and transparency")
@@ -780,6 +804,59 @@ elif page == "Methodology":
         r"L=\max(0,-\min_t B_t)"
     )
 
+
+    st.subheader("Probabilistic financial modeling")
+
+    st.markdown("""
+**M07 | Monte Carlo simulation**
+
+Simulates uncertain FX shocks, emergency expenses,
+and first-transfer delays using configurable
+probability distributions and a reproducible seed.
+
+**M08 | Financial risk probability**
+
+Estimates the proportion of simulated scenarios
+with a liquidity shortage, failed transfer, or both.
+    """)
+
+    st.latex(
+        r"\hat{P}_{risk}=\frac{1}{N}"
+        r"\sum_{i=1}^{N}\mathbf{1}"
+        r"(L_i>0\ \mathrm{or}\ F_i>0)"
+    )
+
+    st.markdown("""
+**M09 | Financial resilience percentiles**
+
+Uses the nearest-rank empirical percentile of
+maximum funding gaps to estimate liquidity
+requirements under selected assumptions.
+    """)
+
+    st.latex(
+        r"Q_p=L_{(\lceil pN\rceil)}"
+    )
+
+    st.markdown("""
+**M10 | Reserve sensitivity**
+
+Estimates the remaining liquidity shortage
+probability after adding a starting USD reserve.
+    """)
+
+    st.latex(
+        r"\hat{P}_{shortfall}(B)="
+        r"\frac{1}{N}\sum_{i=1}^{N}"
+        r"\mathbf{1}(L_i>B)"
+    )
+
+    st.caption(
+        "Probability estimates are conditional on "
+        "illustrative assumptions, not calibrated "
+        "predictions of real financial outcomes."
+    )
+
     st.subheader("Engineering validation")
 
     st.write(
@@ -794,7 +871,7 @@ elif page == "Methodology":
 - Default financial profiles and exchange rates
   are fictional.
 - No live banking or payment processing.
-- No prediction of future currency prices.
+- No calibrated prediction of future currency prices.
 - Transfers are all-or-nothing.
 - Negative balances represent projected unmet
   obligations, not authorized overdrafts.
@@ -815,6 +892,6 @@ elif page == "Methodology":
 st.divider()
 
 st.caption(
-    "BorderWise V3.0 | Global FinTech Challenge 2026 "
+    "BorderWise V4.0 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )
