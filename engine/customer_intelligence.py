@@ -6,6 +6,7 @@ from data.customer_profiles import customer_portfolio
 
 from engine.risk_attribution import analyze_risk_factors
 from engine.decision import compare_strategies
+from engine.capital_allocation import structural_funding_assessment
 
 
 def classify_risk(probability):
@@ -53,7 +54,15 @@ def diagnose_customer(customer, simulations=None, seed=None):
         "residual_risk_probability"
     ]
 
-    if residual >= 1.0 - 1e-9:
+    structural = structural_funding_assessment(
+        customer["initial_home"],
+        customer["initial_usd"],
+        customer["events"],
+        fx_mean_pct=config.fx_mean_pct,
+        additional_usd=config.additional_usd
+    )
+
+    if structural["structural_deficit"]:
         diagnosis = "Structural funding deficit"
     elif attribution["dominant_factor"]:
         diagnosis = attribution["dominant_factor"]
@@ -88,6 +97,7 @@ def diagnose_customer(customer, simulations=None, seed=None):
         "var95": baseline["var95"],
         "cvar95": baseline["cvar95"],
         "diagnosis": diagnosis,
+        "structural_assessment": structural,
         "expected_driver": customer["expected_driver"],
         "residual_risk_probability": residual,
         "lowest_risk_strategy": best["strategy"],
