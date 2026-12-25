@@ -1,0 +1,55 @@
+customer_id,customer_name,currency,scenario_id,scenario,financial_risk_probability,risk_change_pp,expected_funding_gap,transfer_failure_probability,var95,cvar95,affected_funding_events
+CUS-001,Deadline-sensitive student,TWD,MAC-000,Baseline,0.6936,0.0,14271.810366613841,0.0051,23500.0,23500.0,0
+CUS-001,Deadline-sensitive student,TWD,MAC-001,Moderate depreciation,0.7113,1.770000000000005,14285.382435761248,0.0643,23500.0,23500.0,0
+CUS-001,Deadline-sensitive student,TWD,MAC-002,Severe depreciation,0.9646,27.1,14642.381675319952,0.8753,23500.0,24390.15826273198,0
+CUS-001,Deadline-sensitive student,TWD,MAC-003,Inflation shock,1.0,30.64,16615.744534310725,0.0051,26350.0,26350.0,0
+CUS-001,Deadline-sensitive student,TWD,MAC-004,Banking disruption,1.0,30.64,23552.62,0.0051,24100.0,24100.0,0
+CUS-001,Deadline-sensitive student,TWD,MAC-005,Family income shock,0.6936,0.0,14271.810366613841,0.0051,23500.0,23500.0,0
+CUS-001,Deadline-sensitive student,TWD,MAC-006,Combined stress,1.0,30.64,24632.8375,0.2909,24925.0,24925.0,0
+CUS-001,Deadline-sensitive student,TWD,MAC-007,Severe combined crisis,1.0,30.64,28465.187413136602,0.8753,30190.0,30517.358262731977,0
+CUS-001,Deadline-sensitive student,TWD,MAC-008,Favorable currency movement,0.692,-0.16000000000000458,14270.490366613842,0.0,23500.0,23500.0,0
+CUS-002,Currency-sensitive student,JPY,MAC-000,Baseline,0.4483,0.0,411.91059855492597,0.4245,300.0,5860.0046565832945,0
+CUS-002,Currency-sensitive student,JPY,MAC-001,Moderate depreciation,0.6795,23.12,1368.1310186795868,0.6652,3424.57233069,22422.651698055404,0
+CUS-002,Currency-sensitive student,JPY,MAC-002,Severe depreciation,0.9741,52.580000000000005,13683.454983992246,0.9727,26200.0,27514.612796515157,0
+CUS-002,Currency-sensitive student,JPY,MAC-003,Inflation shock,1.0,55.17000000000001,2632.016429538736,0.4245,3630.0,9080.319167469035,0
+CUS-002,Currency-sensitive student,JPY,MAC-004,Banking disruption,1.0,55.17000000000001,23522.255210571133,0.4245,23500.0,23945.104211422684,0
+CUS-002,Currency-sensitive student,JPY,MAC-005,Family income shock,0.4483,0.0,411.91059855492597,0.4245,300.0,5860.0046565832945,0
+CUS-002,Currency-sensitive student,JPY,MAC-006,Combined stress,1.0,55.17000000000001,23975.039644783705,0.8284,27760.0,28142.11289567414,0
+CUS-002,Currency-sensitive student,JPY,MAC-007,Severe combined crisis,1.0,55.17000000000001,29430.801139825762,0.9727,30880.0,32194.61279651516,0
+CUS-002,Currency-sensitive student,JPY,MAC-008,Favorable currency movement,0.0948,-35.35,69.01689688115,0.0568,300.0,1126.3615861749392,0
+CUS-003,Emergency-sensitive student,INR,MAC-000,Baseline,0.3259,0.0,378.170073110126,0.0,1978.13355556,2405.8377988944394,0
+CUS-003,Emergency-sensitive student,INR,MAC-001,Moderate depreciation,0.326,0.009999999999998899,378.200073110126,0.0001,1978.13355556,2405.8377988944394,0
+CUS-003,Emergency-sensitive student,INR,MAC-002,Severe depreciation,0.997,67.11,1354.8539871707849,0.9959,4078.13355556,4505.83779889444,0
+CUS-003,Emergency-sensitive student,INR,MAC-003,Inflation shock,1.0,67.41,2378.460415576563,0.0,5098.13355556,5525.837798894439,0
+CUS-003,Emergency-sensitive student,INR,MAC-004,Banking disruption,1.0,67.41,23500.0,0.0,23500.0,23500.0,0
+CUS-003,Emergency-sensitive student,INR,MAC-005,Family income shock,0.3259,0.0,378.170073110126,0.0,1978.13355556,2405.8377988944394,0
+CUS-003,Emergency-sensitive student,INR,MAC-006,Combined stress,1.0,67.41,23350.0,0.0595,23350.0,23350.0,0
+CUS-003,Emergency-sensitive student,INR,MAC-007,Severe combined crisis,1.0,67.41,27775.0,0.9959,27775.0,27775.0,0
+CUS-003,Emergency-sensitive student,INR,MAC-008,Favorable currency movement,0.3259,0.0,378.170073110126,0.0,1978.13355556,2405.8377988944394,0
+CUS-004,Financially resilient student,KRW,MAC-000,Baseline,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-004,Financially resilient student,KRW,MAC-001,Moderate depreciation,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-004,Financially resilient student,KRW,MAC-002,Severe depreciation,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-004,Financially resilient student,KRW,MAC-003,Inflation shock,0.1752,17.52,236.52,0.0,1350.0,1350.0,0
+CUS-004,Financially resilient student,KRW,MAC-004,Banking disruption,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-004,Financially resilient student,KRW,MAC-005,Family income shock,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-004,Financially resilient student,KRW,MAC-006,Combined stress,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-004,Financially resilient student,KRW,MAC-007,Severe combined crisis,1.0,100.0,3424.6005,0.0,5190.0,5190.0,0
+CUS-004,Financially resilient student,KRW,MAC-008,Favorable currency movement,0.0,0.0,0.0,0.0,0.0,0.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-000,Baseline,0.692,0.0,7935.490366613841,0.0,13500.0,13500.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-001,Moderate depreciation,0.6923,0.030000000000007798,7935.580366613841,0.001,13500.0,13500.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-002,Severe depreciation,0.8104,11.840000000000007,8027.977372254779,0.3928,13500.0,13500.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-003,Inflation shock,1.0,30.800000000000004,10276.124534310726,0.0,16350.0,16350.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-004,Banking disruption,1.0,30.800000000000004,13552.62,0.0,14100.0,14100.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-005,Family income shock,0.692,0.0,7935.490366613841,0.0,13500.0,13500.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-006,Combined stress,1.0,30.800000000000004,14632.8375,0.0171,14925.0,14925.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-007,Severe combined crisis,1.0,30.800000000000004,18424.6005,0.3928,20190.0,20190.0,0
+CUS-005,Scholarship-supported student,TWD,MAC-008,Favorable currency movement,0.692,0.0,7935.490366613841,0.0,13500.0,13500.0,0
+CUS-006,Structurally underfunded student,INR,MAC-000,Baseline,1.0,0.0,29729.950297553878,1.0,32555.11004291,33091.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-001,Moderate depreciation,1.0,0.0,29729.950297553878,1.0,32555.11004291,33091.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-002,Severe depreciation,1.0,0.0,29729.950297553878,1.0,32555.11004291,33091.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-003,Inflation shock,1.0,0.0,32849.95029755388,1.0,35675.11004291,36211.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-004,Banking disruption,1.0,0.0,29729.950297553878,1.0,32555.11004291,33091.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-005,Family income shock,1.0,0.0,29729.950297553878,1.0,32555.11004291,33091.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-006,Combined stress,1.0,0.0,31289.950297553878,1.0,34115.11004291,34651.05618504792,0
+CUS-006,Structurally underfunded student,INR,MAC-007,Severe combined crisis,1.0,0.0,34409.95029755388,1.0,37235.11004291,37771.05618504793,0
+CUS-006,Structurally underfunded student,INR,MAC-008,Favorable currency movement,1.0,0.0,29728.57029755388,1.0,32555.11004291,33091.05618504792,0

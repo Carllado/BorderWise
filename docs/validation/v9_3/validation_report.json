@@ -1,0 +1,5984 @@
+{
+  "customer_count": 6,
+  "scenario_count": 9,
+  "combination_count": 54,
+  "reported_trajectories": 540000,
+  "simulations_per_combination": 10000,
+  "seed": 42,
+  "risk_threshold": 0.05,
+  "equal_weight_baseline_risk": 0.5266333333333333,
+  "equal_weight_mean_resilience": 12.962962962962962,
+  "customers": [
+    {
+      "customer_id": "CUS-001",
+      "name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "simulations": 10000,
+      "seed": 42,
+      "scenario_count": 9,
+      "baseline_risk": 0.6936,
+      "baseline_expected_gap": 14271.810366613841,
+      "baseline_cvar95": 23500.0,
+      "worst_scenario": "Severe combined crisis",
+      "worst_scenario_id": "MAC-007",
+      "worst_risk": 1.0,
+      "worst_expected_gap": 28465.187413136602,
+      "worst_adverse_scenario": "Severe combined crisis",
+      "worst_adverse_risk": 1.0,
+      "maximum_risk_increase_pp": 30.64,
+      "maximum_expected_gap_increase": 14193.37704652276,
+      "worst_tail_scenario": "Severe combined crisis",
+      "maximum_cvar95": 30517.358262731977,
+      "risk_threshold": 0.05,
+      "safe_scenario_count": 0,
+      "resilience_score": 0.0,
+      "equal_weight_scenario_risk": 0.8616777777777778,
+      "scenarios": [
+        {
+          "scenario_id": "MAC-000",
+          "scenario": "Baseline",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.6936,
+          "expected_funding_gap": 14271.810366613841,
+          "conditional_funding_gap": 20576.427864206806,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 23500.0,
+          "cvar90": 23500.0,
+          "cvar95": 23500.0,
+          "cvar99": 23500.0,
+          "worst_funding_gap": 23500.0,
+          "tail_loss_concentration_pct": 8.233012980250122,
+          "shortfall_confidence_interval": {
+            "estimate": 0.6936,
+            "lower": 0.6844916946742403,
+            "upper": 0.7025596211566336,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3064,
+              "probability": 0.3064
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 281,
+              "probability": 0.0281
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 320,
+              "probability": 0.032
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0051,
+          "financial_risk_probability": 0.6936,
+          "fully_funded_probability": 0.3064,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0051,
+            "lower": 0.0038813110835616144,
+            "upper": 0.00669877050373408,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.6936,
+            "lower": 0.6844916946742403,
+            "upper": 0.7025596211566336,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.3064,
+            "shortfall_only": 0.6885,
+            "transfer_failure_only": 0.0,
+            "both": 0.0051
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-001",
+          "scenario": "Moderate depreciation",
+          "fx_shock_pct": 5,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.7113,
+          "expected_funding_gap": 14285.382435761248,
+          "conditional_funding_gap": 20083.484374752214,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 23500.0,
+          "cvar90": 23500.0,
+          "cvar95": 23500.0,
+          "cvar99": 23500.0,
+          "worst_funding_gap": 23500.0,
+          "tail_loss_concentration_pct": 8.225191067048852,
+          "shortfall_confidence_interval": {
+            "estimate": 0.7113,
+            "lower": 0.7023384593533331,
+            "upper": 0.720099262935219,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 2887,
+              "probability": 0.2887
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 437,
+              "probability": 0.0437
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 340,
+              "probability": 0.034
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 1,
+              "probability": 0.0001
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0643,
+          "financial_risk_probability": 0.7113,
+          "fully_funded_probability": 0.2887,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0643,
+            "lower": 0.05965779150234358,
+            "upper": 0.06927682467786399,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.7113,
+            "lower": 0.7023384593533331,
+            "upper": 0.720099262935219,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.2887,
+            "shortfall_only": 0.647,
+            "transfer_failure_only": 0.0,
+            "both": 0.0643
+          },
+          "risk_change_pp": 1.770000000000005,
+          "expected_gap_change": 13.572069147407092,
+          "cvar95_change": 0.0,
+          "worsened_count": 177,
+          "improved_count": 0,
+          "unchanged_count": 9823
+        },
+        {
+          "scenario_id": "MAC-002",
+          "scenario": "Severe depreciation",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.9646,
+          "expected_funding_gap": 14642.381675319952,
+          "conditional_funding_gap": 15179.744635413594,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 26200.0,
+          "cvar90": 23945.079131365994,
+          "cvar95": 24390.15826273198,
+          "cvar99": 26870.791313659898,
+          "worst_funding_gap": 30644.92587331,
+          "tail_loss_concentration_pct": 8.328617162002447,
+          "shortfall_confidence_interval": {
+            "estimate": 0.9646,
+            "lower": 0.9607961068729045,
+            "upper": 0.9680470818410627,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 354,
+              "probability": 0.0354
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 2622,
+              "probability": 0.2622
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 629,
+              "probability": 0.0629
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 10,
+              "probability": 0.001
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6245,
+              "probability": 0.6245
+            },
+            {
+              "category": "Over $25,000",
+              "count": 140,
+              "probability": 0.014
+            }
+          ],
+          "transfer_failure_probability": 0.8753,
+          "financial_risk_probability": 0.9646,
+          "fully_funded_probability": 0.0354,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.8753,
+            "lower": 0.8686802266330965,
+            "upper": 0.8816315441898736,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.9646,
+            "lower": 0.9607961068729045,
+            "upper": 0.9680470818410627,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0354,
+            "shortfall_only": 0.0893,
+            "transfer_failure_only": 0.0,
+            "both": 0.8753
+          },
+          "risk_change_pp": 27.1,
+          "expected_gap_change": 370.57130870611036,
+          "cvar95_change": 890.1582627319804,
+          "worsened_count": 2710,
+          "improved_count": 0,
+          "unchanged_count": 7290
+        },
+        {
+          "scenario_id": "MAC-003",
+          "scenario": "Inflation shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 10,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 16615.744534310725,
+          "conditional_funding_gap": 16615.744534310725,
+          "var90": 26350.0,
+          "var95": 26350.0,
+          "var99": 26350.0,
+          "cvar90": 26350.0,
+          "cvar95": 26350.0,
+          "cvar99": 26350.0,
+          "worst_funding_gap": 26350.0,
+          "tail_loss_concentration_pct": 7.929226386933339,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 3533,
+              "probability": 0.3533
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 132,
+              "probability": 0.0132
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 4583,
+              "probability": 0.4583
+            },
+            {
+              "category": "Over $25,000",
+              "count": 1752,
+              "probability": 0.1752
+            }
+          ],
+          "transfer_failure_probability": 0.0051,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0051,
+            "lower": 0.0038813110835616144,
+            "upper": 0.00669877050373408,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.9949,
+            "transfer_failure_only": 0.0,
+            "both": 0.0051
+          },
+          "risk_change_pp": 30.64,
+          "expected_gap_change": 2343.9341676968834,
+          "cvar95_change": 2850.0,
+          "worsened_count": 3064,
+          "improved_count": 0,
+          "unchanged_count": 6936
+        },
+        {
+          "scenario_id": "MAC-004",
+          "scenario": "Banking disruption",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 14,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 23552.62,
+          "conditional_funding_gap": 23552.62,
+          "var90": 23500.0,
+          "var95": 24100.0,
+          "var99": 24100.0,
+          "cvar90": 24026.2,
+          "cvar95": 24100.0,
+          "cvar99": 24099.999999999996,
+          "worst_funding_gap": 24100.0,
+          "tail_loss_concentration_pct": 5.1162036325470375,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0051,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0051,
+            "lower": 0.0038813110835616144,
+            "upper": 0.00669877050373408,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.9949,
+            "transfer_failure_only": 0.0,
+            "both": 0.0051
+          },
+          "risk_change_pp": 30.64,
+          "expected_gap_change": 9280.809633386158,
+          "cvar95_change": 600.0,
+          "worsened_count": 3064,
+          "improved_count": 0,
+          "unchanged_count": 6936
+        },
+        {
+          "scenario_id": "MAC-005",
+          "scenario": "Family income shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": -30,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.6936,
+          "expected_funding_gap": 14271.810366613841,
+          "conditional_funding_gap": 20576.427864206806,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 23500.0,
+          "cvar90": 23500.0,
+          "cvar95": 23500.0,
+          "cvar99": 23500.0,
+          "worst_funding_gap": 23500.0,
+          "tail_loss_concentration_pct": 8.233012980250122,
+          "shortfall_confidence_interval": {
+            "estimate": 0.6936,
+            "lower": 0.6844916946742403,
+            "upper": 0.7025596211566336,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3064,
+              "probability": 0.3064
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 281,
+              "probability": 0.0281
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 320,
+              "probability": 0.032
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0051,
+          "financial_risk_probability": 0.6936,
+          "fully_funded_probability": 0.3064,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0051,
+            "lower": 0.0038813110835616144,
+            "upper": 0.00669877050373408,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.6936,
+            "lower": 0.6844916946742403,
+            "upper": 0.7025596211566336,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.3064,
+            "shortfall_only": 0.6885,
+            "transfer_failure_only": 0.0,
+            "both": 0.0051
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-006",
+          "scenario": "Combined stress",
+          "fx_shock_pct": 10,
+          "expense_shock_pct": 5,
+          "funding_shock_pct": -20,
+          "transfer_delay_days": 7,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 24632.8375,
+          "conditional_funding_gap": 24632.8375,
+          "var90": 24925.0,
+          "var95": 24925.0,
+          "var99": 24925.0,
+          "cvar90": 24925.0,
+          "cvar95": 24925.0,
+          "cvar99": 24925.000000000004,
+          "worst_funding_gap": 24925.0,
+          "tail_loss_concentration_pct": 5.059303460269244,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.2909,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.2909,
+            "lower": 0.282079925976824,
+            "upper": 0.2998806621417928,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.7091,
+            "transfer_failure_only": 0.0,
+            "both": 0.2909
+          },
+          "risk_change_pp": 30.64,
+          "expected_gap_change": 10361.02713338616,
+          "cvar95_change": 1425.0,
+          "worsened_count": 3064,
+          "improved_count": 0,
+          "unchanged_count": 6936
+        },
+        {
+          "scenario_id": "MAC-007",
+          "scenario": "Severe combined crisis",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 15,
+          "funding_shock_pct": -40,
+          "transfer_delay_days": 21,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 28465.187413136602,
+          "conditional_funding_gap": 28465.187413136602,
+          "var90": 30190.0,
+          "var95": 30190.0,
+          "var99": 30880.0,
+          "cvar90": 30353.679131365992,
+          "cvar95": 30517.358262731977,
+          "cvar99": 31550.791313659898,
+          "worst_funding_gap": 35324.92587331,
+          "tail_loss_concentration_pct": 5.3604702860042135,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 0.8753,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.8753,
+            "lower": 0.8686802266330965,
+            "upper": 0.8816315441898736,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.1247,
+            "transfer_failure_only": 0.0,
+            "both": 0.8753
+          },
+          "risk_change_pp": 30.64,
+          "expected_gap_change": 14193.37704652276,
+          "cvar95_change": 7017.358262731977,
+          "worsened_count": 3064,
+          "improved_count": 0,
+          "unchanged_count": 6936
+        },
+        {
+          "scenario_id": "MAC-008",
+          "scenario": "Favorable currency movement",
+          "fx_shock_pct": -10,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.692,
+          "expected_funding_gap": 14270.490366613842,
+          "conditional_funding_gap": 20622.09590551133,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 23500.0,
+          "cvar90": 23500.0,
+          "cvar95": 23500.0,
+          "cvar99": 23500.0,
+          "worst_funding_gap": 23500.0,
+          "tail_loss_concentration_pct": 8.233774522205215,
+          "shortfall_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3080,
+              "probability": 0.308
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 266,
+              "probability": 0.0266
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 319,
+              "probability": 0.0319
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.692,
+          "fully_funded_probability": 0.308,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.308,
+            "shortfall_only": 0.692,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": -0.16000000000000458,
+          "expected_gap_change": -1.319999999999709,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 16,
+          "unchanged_count": 9984
+        }
+      ]
+    },
+    {
+      "customer_id": "CUS-002",
+      "name": "Currency-sensitive student",
+      "currency": "JPY",
+      "simulations": 10000,
+      "seed": 42,
+      "scenario_count": 9,
+      "baseline_risk": 0.4483,
+      "baseline_expected_gap": 411.91059855492597,
+      "baseline_cvar95": 5860.0046565832945,
+      "worst_scenario": "Severe combined crisis",
+      "worst_scenario_id": "MAC-007",
+      "worst_risk": 1.0,
+      "worst_expected_gap": 29430.801139825762,
+      "worst_adverse_scenario": "Severe combined crisis",
+      "worst_adverse_risk": 1.0,
+      "maximum_risk_increase_pp": 55.17000000000001,
+      "maximum_expected_gap_increase": 29018.890541270837,
+      "worst_tail_scenario": "Severe combined crisis",
+      "maximum_cvar95": 32194.61279651516,
+      "risk_threshold": 0.05,
+      "safe_scenario_count": 0,
+      "resilience_score": 0.0,
+      "equal_weight_scenario_risk": 0.7383333333333333,
+      "scenarios": [
+        {
+          "scenario_id": "MAC-000",
+          "scenario": "Baseline",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.4483,
+          "expected_funding_gap": 411.91059855492597,
+          "conditional_funding_gap": 918.8280137294803,
+          "var90": 300.0,
+          "var95": 300.0,
+          "var99": 4344.2022639,
+          "cvar90": 3080.0023282916504,
+          "cvar95": 5860.0046565832945,
+          "cvar99": 21583.548114103985,
+          "worst_funding_gap": 29401.9378234,
+          "tail_loss_concentration_pct": 71.13199656844829,
+          "shortfall_confidence_interval": {
+            "estimate": 0.4483,
+            "lower": 0.4385744126849354,
+            "upper": 0.4580652927465924,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 5517,
+              "probability": 0.5517
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 4079,
+              "probability": 0.4079
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 325,
+              "probability": 0.0325
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 1,
+              "probability": 0.0001
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 78,
+              "probability": 0.0078
+            }
+          ],
+          "transfer_failure_probability": 0.4245,
+          "financial_risk_probability": 0.4483,
+          "fully_funded_probability": 0.5517,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.4245,
+            "lower": 0.41484335578607123,
+            "upper": 0.4342146279679008,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.4483,
+            "lower": 0.4385744126849354,
+            "upper": 0.4580652927465924,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.5517,
+            "shortfall_only": 0.0238,
+            "transfer_failure_only": 0.0,
+            "both": 0.4245
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-001",
+          "scenario": "Moderate depreciation",
+          "fx_shock_pct": 5,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.6795,
+          "expected_funding_gap": 1368.1310186795868,
+          "conditional_funding_gap": 2013.4378494180824,
+          "var90": 300.0,
+          "var95": 3424.57233069,
+          "var99": 26200.0,
+          "cvar90": 11946.241411573952,
+          "cvar95": 22422.651698055404,
+          "cvar99": 26787.318724277997,
+          "worst_funding_gap": 30730.93191815,
+          "tail_loss_concentration_pct": 81.94628800864407,
+          "shortfall_confidence_interval": {
+            "estimate": 0.6795,
+            "lower": 0.6702860288155181,
+            "upper": 0.688576115769409,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3205,
+              "probability": 0.3205
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 6014,
+              "probability": 0.6014
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 367,
+              "probability": 0.0367
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 2,
+              "probability": 0.0002
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 412,
+              "probability": 0.0412
+            }
+          ],
+          "transfer_failure_probability": 0.6652,
+          "financial_risk_probability": 0.6795,
+          "fully_funded_probability": 0.3205,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.6652,
+            "lower": 0.6558886500845935,
+            "upper": 0.674384476853735,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.6795,
+            "lower": 0.6702860288155181,
+            "upper": 0.688576115769409,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.3205,
+            "shortfall_only": 0.0143,
+            "transfer_failure_only": 0.0,
+            "both": 0.6652
+          },
+          "risk_change_pp": 23.12,
+          "expected_gap_change": 956.2204201246608,
+          "cvar95_change": 16562.64704147211,
+          "worsened_count": 2312,
+          "improved_count": 0,
+          "unchanged_count": 7688
+        },
+        {
+          "scenario_id": "MAC-002",
+          "scenario": "Severe depreciation",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.9741,
+          "expected_funding_gap": 13683.454983992246,
+          "conditional_funding_gap": 14047.279523654908,
+          "var90": 26200.0,
+          "var95": 26200.0,
+          "var99": 29042.74191465,
+          "cvar90": 26857.306398257577,
+          "cvar95": 27514.612796515157,
+          "cvar99": 29740.854810362096,
+          "worst_funding_gap": 30984.92420348,
+          "tail_loss_concentration_pct": 10.053971321096704,
+          "shortfall_confidence_interval": {
+            "estimate": 0.9741,
+            "lower": 0.970800076686797,
+            "upper": 0.9770358160581274,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 259,
+              "probability": 0.0259
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 4393,
+              "probability": 0.4393
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 225,
+              "probability": 0.0225
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 2,
+              "probability": 0.0002
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 5121,
+              "probability": 0.5121
+            }
+          ],
+          "transfer_failure_probability": 0.9727,
+          "financial_risk_probability": 0.9741,
+          "fully_funded_probability": 0.0259,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.9727,
+            "lower": 0.969320060383026,
+            "upper": 0.9757169075573363,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.9741,
+            "lower": 0.970800076686797,
+            "upper": 0.9770358160581274,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0259,
+            "shortfall_only": 0.0014,
+            "transfer_failure_only": 0.0,
+            "both": 0.9727
+          },
+          "risk_change_pp": 52.580000000000005,
+          "expected_gap_change": 13271.544385437319,
+          "cvar95_change": 21654.608139931865,
+          "worsened_count": 5258,
+          "improved_count": 0,
+          "unchanged_count": 4742
+        },
+        {
+          "scenario_id": "MAC-003",
+          "scenario": "Inflation shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 10,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 2632.016429538736,
+          "conditional_funding_gap": 2632.016429538736,
+          "var90": 3630.0,
+          "var95": 3630.0,
+          "var99": 7674.2022639,
+          "cvar90": 6355.15958373452,
+          "cvar95": 9080.319167469035,
+          "cvar99": 24749.748114103986,
+          "worst_funding_gap": 32521.9378234,
+          "tail_loss_concentration_pct": 17.249738765993136,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 9690,
+              "probability": 0.969
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 232,
+              "probability": 0.0232
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 78,
+              "probability": 0.0078
+            }
+          ],
+          "transfer_failure_probability": 0.4245,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.4245,
+            "lower": 0.41484335578607123,
+            "upper": 0.4342146279679008,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.5755,
+            "transfer_failure_only": 0.0,
+            "both": 0.4245
+          },
+          "risk_change_pp": 55.17000000000001,
+          "expected_gap_change": 2220.10583098381,
+          "cvar95_change": 3220.3145108857407,
+          "worsened_count": 5517,
+          "improved_count": 0,
+          "unchanged_count": 4483
+        },
+        {
+          "scenario_id": "MAC-004",
+          "scenario": "Banking disruption",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 14,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 23522.255210571133,
+          "conditional_funding_gap": 23522.255210571133,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 23500.0,
+          "cvar90": 23722.552105711344,
+          "cvar95": 23945.104211422684,
+          "cvar99": 25725.521057113398,
+          "worst_funding_gap": 29401.9378234,
+          "tail_loss_concentration_pct": 5.089882750838772,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 9922,
+              "probability": 0.9922
+            },
+            {
+              "category": "Over $25,000",
+              "count": 78,
+              "probability": 0.0078
+            }
+          ],
+          "transfer_failure_probability": 0.4245,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.4245,
+            "lower": 0.41484335578607123,
+            "upper": 0.4342146279679008,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.5755,
+            "transfer_failure_only": 0.0,
+            "both": 0.4245
+          },
+          "risk_change_pp": 55.17000000000001,
+          "expected_gap_change": 23110.344612016208,
+          "cvar95_change": 18085.09955483939,
+          "worsened_count": 5517,
+          "improved_count": 0,
+          "unchanged_count": 4483
+        },
+        {
+          "scenario_id": "MAC-005",
+          "scenario": "Family income shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": -30,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.4483,
+          "expected_funding_gap": 411.91059855492597,
+          "conditional_funding_gap": 918.8280137294803,
+          "var90": 300.0,
+          "var95": 300.0,
+          "var99": 4344.2022639,
+          "cvar90": 3080.0023282916504,
+          "cvar95": 5860.0046565832945,
+          "cvar99": 21583.548114103985,
+          "worst_funding_gap": 29401.9378234,
+          "tail_loss_concentration_pct": 71.13199656844829,
+          "shortfall_confidence_interval": {
+            "estimate": 0.4483,
+            "lower": 0.4385744126849354,
+            "upper": 0.4580652927465924,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 5517,
+              "probability": 0.5517
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 4079,
+              "probability": 0.4079
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 325,
+              "probability": 0.0325
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 1,
+              "probability": 0.0001
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 78,
+              "probability": 0.0078
+            }
+          ],
+          "transfer_failure_probability": 0.4245,
+          "financial_risk_probability": 0.4483,
+          "fully_funded_probability": 0.5517,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.4245,
+            "lower": 0.41484335578607123,
+            "upper": 0.4342146279679008,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.4483,
+            "lower": 0.4385744126849354,
+            "upper": 0.4580652927465924,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.5517,
+            "shortfall_only": 0.0238,
+            "transfer_failure_only": 0.0,
+            "both": 0.4245
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-006",
+          "scenario": "Combined stress",
+          "fx_shock_pct": 10,
+          "expense_shock_pct": 5,
+          "funding_shock_pct": -20,
+          "transfer_delay_days": 7,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 23975.039644783705,
+          "conditional_funding_gap": 23975.039644783705,
+          "var90": 27760.0,
+          "var95": 27760.0,
+          "var99": 27760.0,
+          "cvar90": 27951.05644783707,
+          "cvar95": 28142.11289567414,
+          "cvar99": 29670.5644783707,
+          "worst_funding_gap": 32290.93191815,
+          "tail_loss_concentration_pct": 5.869044079307097,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 8626,
+              "probability": 0.8626
+            },
+            {
+              "category": "Over $25,000",
+              "count": 1374,
+              "probability": 0.1374
+            }
+          ],
+          "transfer_failure_probability": 0.8284,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.8284,
+            "lower": 0.8208845382760992,
+            "upper": 0.8356632515940405,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.1716,
+            "transfer_failure_only": 0.0,
+            "both": 0.8284
+          },
+          "risk_change_pp": 55.17000000000001,
+          "expected_gap_change": 23563.12904622878,
+          "cvar95_change": 22282.10823909085,
+          "worsened_count": 5517,
+          "improved_count": 0,
+          "unchanged_count": 4483
+        },
+        {
+          "scenario_id": "MAC-007",
+          "scenario": "Severe combined crisis",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 15,
+          "funding_shock_pct": -40,
+          "transfer_delay_days": 21,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29430.801139825762,
+          "conditional_funding_gap": 29430.801139825762,
+          "var90": 30880.0,
+          "var95": 30880.0,
+          "var99": 33722.74191465,
+          "cvar90": 31537.30639825758,
+          "cvar95": 32194.61279651516,
+          "cvar99": 34420.85481036209,
+          "worst_funding_gap": 35664.92420348,
+          "tail_loss_concentration_pct": 5.469544074515425,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 0.9727,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.9727,
+            "lower": 0.969320060383026,
+            "upper": 0.9757169075573363,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0273,
+            "transfer_failure_only": 0.0,
+            "both": 0.9727
+          },
+          "risk_change_pp": 55.17000000000001,
+          "expected_gap_change": 29018.890541270837,
+          "cvar95_change": 26334.608139931865,
+          "worsened_count": 5517,
+          "improved_count": 0,
+          "unchanged_count": 4483
+        },
+        {
+          "scenario_id": "MAC-008",
+          "scenario": "Favorable currency movement",
+          "fx_shock_pct": -10,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0948,
+          "expected_funding_gap": 69.01689688115,
+          "conditional_funding_gap": 728.0263384087552,
+          "var90": 0.0,
+          "var95": 300.0,
+          "var99": 1850.24187047,
+          "cvar90": 690.1689688115001,
+          "cvar95": 1126.3615861749392,
+          "cvar99": 2595.897180545099,
+          "worst_funding_gap": 4830.93191815,
+          "tail_loss_concentration_pct": 81.60042229329589,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0948,
+            "lower": 0.0892131013003006,
+            "upper": 0.10069809097929569,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 9052,
+              "probability": 0.9052
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 718,
+              "probability": 0.0718
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 230,
+              "probability": 0.023
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0568,
+          "financial_risk_probability": 0.0948,
+          "fully_funded_probability": 0.9052,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0568,
+            "lower": 0.05243133353814889,
+            "upper": 0.06150904261761884,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0948,
+            "lower": 0.0892131013003006,
+            "upper": 0.10069809097929569,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.9052,
+            "shortfall_only": 0.038,
+            "transfer_failure_only": 0.0,
+            "both": 0.0568
+          },
+          "risk_change_pp": -35.35,
+          "expected_gap_change": -342.893701673776,
+          "cvar95_change": -4733.643070408355,
+          "worsened_count": 0,
+          "improved_count": 3535,
+          "unchanged_count": 6465
+        }
+      ]
+    },
+    {
+      "customer_id": "CUS-003",
+      "name": "Emergency-sensitive student",
+      "currency": "INR",
+      "simulations": 10000,
+      "seed": 42,
+      "scenario_count": 9,
+      "baseline_risk": 0.3259,
+      "baseline_expected_gap": 378.170073110126,
+      "baseline_cvar95": 2405.8377988944394,
+      "worst_scenario": "Severe combined crisis",
+      "worst_scenario_id": "MAC-007",
+      "worst_risk": 1.0,
+      "worst_expected_gap": 27775.0,
+      "worst_adverse_scenario": "Severe combined crisis",
+      "worst_adverse_risk": 1.0,
+      "maximum_risk_increase_pp": 67.41,
+      "maximum_expected_gap_increase": 27396.829926889874,
+      "worst_tail_scenario": "Severe combined crisis",
+      "maximum_cvar95": 27775.0,
+      "risk_threshold": 0.05,
+      "safe_scenario_count": 0,
+      "resilience_score": 0.0,
+      "equal_weight_scenario_risk": 0.7000777777777778,
+      "scenarios": [
+        {
+          "scenario_id": "MAC-000",
+          "scenario": "Baseline",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.3259,
+          "expected_funding_gap": 378.170073110126,
+          "conditional_funding_gap": 1160.3868459960909,
+          "var90": 1521.4779982,
+          "var95": 1978.13355556,
+          "var99": 2693.74219703,
+          "cvar90": 2075.08646034823,
+          "cvar95": 2405.8377988944394,
+          "cvar99": 2861.6732331915,
+          "worst_funding_gap": 3138.24626941,
+          "tail_loss_concentration_pct": 31.808939548130784,
+          "shortfall_confidence_interval": {
+            "estimate": 0.3259,
+            "lower": 0.31678182496623775,
+            "upper": 0.33515188326643175,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 6741,
+              "probability": 0.6741
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 1535,
+              "probability": 0.1535
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 1724,
+              "probability": 0.1724
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.3259,
+          "fully_funded_probability": 0.6741,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.3259,
+            "lower": 0.31678182496623775,
+            "upper": 0.33515188326643175,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.6741,
+            "shortfall_only": 0.3259,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-001",
+          "scenario": "Moderate depreciation",
+          "fx_shock_pct": 5,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.326,
+          "expected_funding_gap": 378.200073110126,
+          "conditional_funding_gap": 1160.1229236506933,
+          "var90": 1521.4779982,
+          "var95": 1978.13355556,
+          "var99": 2693.74219703,
+          "cvar90": 2075.08646034823,
+          "cvar95": 2405.8377988944394,
+          "cvar99": 2861.6732331915,
+          "worst_funding_gap": 3138.24626941,
+          "tail_loss_concentration_pct": 31.80641636462477,
+          "shortfall_confidence_interval": {
+            "estimate": 0.326,
+            "lower": 0.31688105922405163,
+            "upper": 0.3352525722089438,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 6740,
+              "probability": 0.674
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 1536,
+              "probability": 0.1536
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 1724,
+              "probability": 0.1724
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0001,
+          "financial_risk_probability": 0.326,
+          "fully_funded_probability": 0.674,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0001,
+            "lower": 1.7652673601122363e-05,
+            "upper": 0.0005662688974013379,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.326,
+            "lower": 0.31688105922405163,
+            "upper": 0.3352525722089438,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.674,
+            "shortfall_only": 0.3259,
+            "transfer_failure_only": 0.0,
+            "both": 0.0001
+          },
+          "risk_change_pp": 0.009999999999998899,
+          "expected_gap_change": 0.03000000000002956,
+          "cvar95_change": 0.0,
+          "worsened_count": 1,
+          "improved_count": 0,
+          "unchanged_count": 9999
+        },
+        {
+          "scenario_id": "MAC-002",
+          "scenario": "Severe depreciation",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.997,
+          "expected_funding_gap": 1354.8539871707849,
+          "conditional_funding_gap": 1358.930779509313,
+          "var90": 3621.4779982,
+          "var95": 4078.13355556,
+          "var99": 4793.74219703,
+          "cvar90": 4175.0864603482305,
+          "cvar95": 4505.83779889444,
+          "cvar99": 4961.6732331915,
+          "worst_funding_gap": 5238.24626941,
+          "tail_loss_concentration_pct": 16.6284996079303,
+          "shortfall_confidence_interval": {
+            "estimate": 0.997,
+            "lower": 0.9957205933135995,
+            "upper": 0.9978977123059478,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 30,
+              "probability": 0.003
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 6052,
+              "probability": 0.6052
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 3879,
+              "probability": 0.3879
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 39,
+              "probability": 0.0039
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.9959,
+          "financial_risk_probability": 0.997,
+          "fully_funded_probability": 0.003,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.9959,
+            "lower": 0.9944430050723087,
+            "upper": 0.9969761453436542,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.997,
+            "lower": 0.9957205933135995,
+            "upper": 0.9978977123059478,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.003,
+            "shortfall_only": 0.0011,
+            "transfer_failure_only": 0.0,
+            "both": 0.9959
+          },
+          "risk_change_pp": 67.11,
+          "expected_gap_change": 976.6839140606589,
+          "cvar95_change": 2100.000000000001,
+          "worsened_count": 6711,
+          "improved_count": 0,
+          "unchanged_count": 3289
+        },
+        {
+          "scenario_id": "MAC-003",
+          "scenario": "Inflation shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 10,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 2378.460415576563,
+          "conditional_funding_gap": 2378.460415576563,
+          "var90": 4641.4779982,
+          "var95": 5098.13355556,
+          "var99": 5813.74219703,
+          "cvar90": 5195.086460348231,
+          "cvar95": 5525.837798894439,
+          "cvar99": 5981.673233191498,
+          "worst_funding_gap": 6258.24626941,
+          "tail_loss_concentration_pct": 11.616417415874716,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 9407,
+              "probability": 0.9407
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 593,
+              "probability": 0.0593
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 1.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 67.41,
+          "expected_gap_change": 2000.2903424664369,
+          "cvar95_change": 3120.0,
+          "worsened_count": 6741,
+          "improved_count": 0,
+          "unchanged_count": 3259
+        },
+        {
+          "scenario_id": "MAC-004",
+          "scenario": "Banking disruption",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 14,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 23500.0,
+          "conditional_funding_gap": 23500.0,
+          "var90": 23500.0,
+          "var95": 23500.0,
+          "var99": 23500.0,
+          "cvar90": 23500.0,
+          "cvar95": 23500.0,
+          "cvar99": 23500.0,
+          "worst_funding_gap": 23500.0,
+          "tail_loss_concentration_pct": 5.0,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 1.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 67.41,
+          "expected_gap_change": 23121.829926889874,
+          "cvar95_change": 21094.16220110556,
+          "worsened_count": 6741,
+          "improved_count": 0,
+          "unchanged_count": 3259
+        },
+        {
+          "scenario_id": "MAC-005",
+          "scenario": "Family income shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": -30,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.3259,
+          "expected_funding_gap": 378.170073110126,
+          "conditional_funding_gap": 1160.3868459960909,
+          "var90": 1521.4779982,
+          "var95": 1978.13355556,
+          "var99": 2693.74219703,
+          "cvar90": 2075.08646034823,
+          "cvar95": 2405.8377988944394,
+          "cvar99": 2861.6732331915,
+          "worst_funding_gap": 3138.24626941,
+          "tail_loss_concentration_pct": 31.808939548130784,
+          "shortfall_confidence_interval": {
+            "estimate": 0.3259,
+            "lower": 0.31678182496623775,
+            "upper": 0.33515188326643175,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 6741,
+              "probability": 0.6741
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 1535,
+              "probability": 0.1535
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 1724,
+              "probability": 0.1724
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.3259,
+          "fully_funded_probability": 0.6741,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.3259,
+            "lower": 0.31678182496623775,
+            "upper": 0.33515188326643175,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.6741,
+            "shortfall_only": 0.3259,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-006",
+          "scenario": "Combined stress",
+          "fx_shock_pct": 10,
+          "expense_shock_pct": 5,
+          "funding_shock_pct": -20,
+          "transfer_delay_days": 7,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 23350.0,
+          "conditional_funding_gap": 23350.0,
+          "var90": 23350.0,
+          "var95": 23350.0,
+          "var99": 23350.0,
+          "cvar90": 23350.0,
+          "cvar95": 23350.0,
+          "cvar99": 23350.0,
+          "worst_funding_gap": 23350.0,
+          "tail_loss_concentration_pct": 5.0,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0595,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0595,
+            "lower": 0.0550305022354411,
+            "upper": 0.06430780032912498,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.9405,
+            "transfer_failure_only": 0.0,
+            "both": 0.0595
+          },
+          "risk_change_pp": 67.41,
+          "expected_gap_change": 22971.829926889874,
+          "cvar95_change": 20944.16220110556,
+          "worsened_count": 6741,
+          "improved_count": 0,
+          "unchanged_count": 3259
+        },
+        {
+          "scenario_id": "MAC-007",
+          "scenario": "Severe combined crisis",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 15,
+          "funding_shock_pct": -40,
+          "transfer_delay_days": 21,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 27775.0,
+          "conditional_funding_gap": 27775.0,
+          "var90": 27775.0,
+          "var95": 27775.0,
+          "var99": 27775.0,
+          "cvar90": 27775.0,
+          "cvar95": 27775.0,
+          "cvar99": 27775.0,
+          "worst_funding_gap": 27775.0,
+          "tail_loss_concentration_pct": 5.0,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 0.9959,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.9959,
+            "lower": 0.9944430050723087,
+            "upper": 0.9969761453436542,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0041,
+            "transfer_failure_only": 0.0,
+            "both": 0.9959
+          },
+          "risk_change_pp": 67.41,
+          "expected_gap_change": 27396.829926889874,
+          "cvar95_change": 25369.16220110556,
+          "worsened_count": 6741,
+          "improved_count": 0,
+          "unchanged_count": 3259
+        },
+        {
+          "scenario_id": "MAC-008",
+          "scenario": "Favorable currency movement",
+          "fx_shock_pct": -10,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.3259,
+          "expected_funding_gap": 378.170073110126,
+          "conditional_funding_gap": 1160.3868459960909,
+          "var90": 1521.4779982,
+          "var95": 1978.13355556,
+          "var99": 2693.74219703,
+          "cvar90": 2075.08646034823,
+          "cvar95": 2405.8377988944394,
+          "cvar99": 2861.6732331915,
+          "worst_funding_gap": 3138.24626941,
+          "tail_loss_concentration_pct": 31.808939548130784,
+          "shortfall_confidence_interval": {
+            "estimate": 0.3259,
+            "lower": 0.31678182496623775,
+            "upper": 0.33515188326643175,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 6741,
+              "probability": 0.6741
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 1535,
+              "probability": 0.1535
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 1724,
+              "probability": 0.1724
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.3259,
+          "fully_funded_probability": 0.6741,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.3259,
+            "lower": 0.31678182496623775,
+            "upper": 0.33515188326643175,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.6741,
+            "shortfall_only": 0.3259,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        }
+      ]
+    },
+    {
+      "customer_id": "CUS-004",
+      "name": "Financially resilient student",
+      "currency": "KRW",
+      "simulations": 10000,
+      "seed": 42,
+      "scenario_count": 9,
+      "baseline_risk": 0.0,
+      "baseline_expected_gap": 0.0,
+      "baseline_cvar95": 0.0,
+      "worst_scenario": "Severe combined crisis",
+      "worst_scenario_id": "MAC-007",
+      "worst_risk": 1.0,
+      "worst_expected_gap": 3424.6005,
+      "worst_adverse_scenario": "Severe combined crisis",
+      "worst_adverse_risk": 1.0,
+      "maximum_risk_increase_pp": 100.0,
+      "maximum_expected_gap_increase": 3424.6005,
+      "worst_tail_scenario": "Severe combined crisis",
+      "maximum_cvar95": 5190.0,
+      "risk_threshold": 0.05,
+      "safe_scenario_count": 7,
+      "resilience_score": 77.77777777777777,
+      "equal_weight_scenario_risk": 0.1305777777777778,
+      "scenarios": [
+        {
+          "scenario_id": "MAC-000",
+          "scenario": "Baseline",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-001",
+          "scenario": "Moderate depreciation",
+          "fx_shock_pct": 5,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-002",
+          "scenario": "Severe depreciation",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-003",
+          "scenario": "Inflation shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 10,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.1752,
+          "expected_funding_gap": 236.52,
+          "conditional_funding_gap": 1350.0,
+          "var90": 1350.0,
+          "var95": 1350.0,
+          "var99": 1350.0,
+          "cvar90": 1350.0,
+          "cvar95": 1350.0,
+          "cvar99": 1350.0,
+          "worst_funding_gap": 1350.0,
+          "tail_loss_concentration_pct": 28.538812785388128,
+          "shortfall_confidence_interval": {
+            "estimate": 0.1752,
+            "lower": 0.16787453979120837,
+            "upper": 0.18277490555038312,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 8248,
+              "probability": 0.8248
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 1752,
+              "probability": 0.1752
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.1752,
+          "fully_funded_probability": 0.8248,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.1752,
+            "lower": 0.16787453979120837,
+            "upper": 0.18277490555038312,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.8248,
+            "shortfall_only": 0.1752,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 17.52,
+          "expected_gap_change": 236.52,
+          "cvar95_change": 1350.0,
+          "worsened_count": 1752,
+          "improved_count": 0,
+          "unchanged_count": 8248
+        },
+        {
+          "scenario_id": "MAC-004",
+          "scenario": "Banking disruption",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 14,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-005",
+          "scenario": "Family income shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": -30,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-006",
+          "scenario": "Combined stress",
+          "fx_shock_pct": 10,
+          "expense_shock_pct": 5,
+          "funding_shock_pct": -20,
+          "transfer_delay_days": 7,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-007",
+          "scenario": "Severe combined crisis",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 15,
+          "funding_shock_pct": -40,
+          "transfer_delay_days": 21,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 3424.6005,
+          "conditional_funding_gap": 3424.6005,
+          "var90": 3465.0,
+          "var95": 5190.0,
+          "var99": 5190.0,
+          "cvar90": 4977.825,
+          "cvar95": 5190.0,
+          "cvar99": 5190.0,
+          "worst_funding_gap": 5190.0,
+          "tail_loss_concentration_pct": 7.57752619612127,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 9123,
+              "probability": 0.9123
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 877,
+              "probability": 0.0877
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 1.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 100.0,
+          "expected_gap_change": 3424.6005,
+          "cvar95_change": 5190.0,
+          "worsened_count": 10000,
+          "improved_count": 0,
+          "unchanged_count": 0
+        },
+        {
+          "scenario_id": "MAC-008",
+          "scenario": "Favorable currency movement",
+          "fx_shock_pct": -10,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.0,
+          "expected_funding_gap": 0.0,
+          "conditional_funding_gap": 0.0,
+          "var90": 0.0,
+          "var95": 0.0,
+          "var99": 0.0,
+          "cvar90": 0.0,
+          "cvar95": 0.0,
+          "cvar99": 0.0,
+          "worst_funding_gap": 0.0,
+          "tail_loss_concentration_pct": 0.0,
+          "shortfall_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.0,
+          "fully_funded_probability": 1.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 1.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        }
+      ]
+    },
+    {
+      "customer_id": "CUS-005",
+      "name": "Scholarship-supported student",
+      "currency": "TWD",
+      "simulations": 10000,
+      "seed": 42,
+      "scenario_count": 9,
+      "baseline_risk": 0.692,
+      "baseline_expected_gap": 7935.490366613841,
+      "baseline_cvar95": 13500.0,
+      "worst_scenario": "Severe combined crisis",
+      "worst_scenario_id": "MAC-007",
+      "worst_risk": 1.0,
+      "worst_expected_gap": 18424.6005,
+      "worst_adverse_scenario": "Severe combined crisis",
+      "worst_adverse_risk": 1.0,
+      "maximum_risk_increase_pp": 30.800000000000004,
+      "maximum_expected_gap_increase": 10489.110133386159,
+      "worst_tail_scenario": "Severe combined crisis",
+      "maximum_cvar95": 20190.0,
+      "risk_threshold": 0.05,
+      "safe_scenario_count": 0,
+      "resilience_score": 0.0,
+      "equal_weight_scenario_risk": 0.8420777777777777,
+      "scenarios": [
+        {
+          "scenario_id": "MAC-000",
+          "scenario": "Baseline",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.692,
+          "expected_funding_gap": 7935.490366613841,
+          "conditional_funding_gap": 11467.471628054682,
+          "var90": 13500.0,
+          "var95": 13500.0,
+          "var99": 13500.0,
+          "cvar90": 13500.0,
+          "cvar95": 13500.0,
+          "cvar99": 13500.0,
+          "worst_funding_gap": 13500.0,
+          "tail_loss_concentration_pct": 8.506090598255364,
+          "shortfall_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3080,
+              "probability": 0.308
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 266,
+              "probability": 0.0266
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 319,
+              "probability": 0.0319
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.692,
+          "fully_funded_probability": 0.308,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.308,
+            "shortfall_only": 0.692,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-001",
+          "scenario": "Moderate depreciation",
+          "fx_shock_pct": 5,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.6923,
+          "expected_funding_gap": 7935.580366613841,
+          "conditional_funding_gap": 11462.632336579285,
+          "var90": 13500.0,
+          "var95": 13500.0,
+          "var99": 13500.0,
+          "cvar90": 13500.0,
+          "cvar95": 13500.0,
+          "cvar99": 13500.0,
+          "worst_funding_gap": 13500.0,
+          "tail_loss_concentration_pct": 8.505994127913123,
+          "shortfall_confidence_interval": {
+            "estimate": 0.6923,
+            "lower": 0.6831815422330554,
+            "upper": 0.7012707719935825,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3077,
+              "probability": 0.3077
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 269,
+              "probability": 0.0269
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 319,
+              "probability": 0.0319
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.001,
+          "financial_risk_probability": 0.6923,
+          "fully_funded_probability": 0.3077,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.001,
+            "lower": 0.0005432859864972466,
+            "upper": 0.001839944387437996,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.6923,
+            "lower": 0.6831815422330554,
+            "upper": 0.7012707719935825,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.3077,
+            "shortfall_only": 0.6913,
+            "transfer_failure_only": 0.0,
+            "both": 0.001
+          },
+          "risk_change_pp": 0.030000000000007798,
+          "expected_gap_change": 0.09000000000014552,
+          "cvar95_change": 0.0,
+          "worsened_count": 3,
+          "improved_count": 0,
+          "unchanged_count": 9997
+        },
+        {
+          "scenario_id": "MAC-002",
+          "scenario": "Severe depreciation",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.8104,
+          "expected_funding_gap": 8027.977372254779,
+          "conditional_funding_gap": 9906.191229337091,
+          "var90": 13500.0,
+          "var95": 13500.0,
+          "var99": 13500.0,
+          "cvar90": 13500.0,
+          "cvar95": 13500.0,
+          "cvar99": 13500.0,
+          "worst_funding_gap": 13500.0,
+          "tail_loss_concentration_pct": 8.408095447962332,
+          "shortfall_confidence_interval": {
+            "estimate": 0.8104,
+            "lower": 0.8025986025863309,
+            "upper": 0.8179630112251531,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 1896,
+              "probability": 0.1896
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 1300,
+              "probability": 0.13
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 463,
+              "probability": 0.0463
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 6,
+              "probability": 0.0006
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.3928,
+          "financial_risk_probability": 0.8104,
+          "fully_funded_probability": 0.1896,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.3928,
+            "lower": 0.3832709797076114,
+            "upper": 0.4024113495430615,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.8104,
+            "lower": 0.8025986025863309,
+            "upper": 0.8179630112251531,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.1896,
+            "shortfall_only": 0.4176,
+            "transfer_failure_only": 0.0,
+            "both": 0.3928
+          },
+          "risk_change_pp": 11.840000000000007,
+          "expected_gap_change": 92.48700564093815,
+          "cvar95_change": 0.0,
+          "worsened_count": 1184,
+          "improved_count": 0,
+          "unchanged_count": 8816
+        },
+        {
+          "scenario_id": "MAC-003",
+          "scenario": "Inflation shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 10,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 10276.124534310726,
+          "conditional_funding_gap": 10276.124534310726,
+          "var90": 16350.0,
+          "var95": 16350.0,
+          "var99": 16350.0,
+          "cvar90": 16350.0,
+          "cvar95": 16350.0,
+          "cvar99": 16350.0,
+          "worst_funding_gap": 16350.0,
+          "tail_loss_concentration_pct": 7.955333718178164,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 3535,
+              "probability": 0.3535
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 130,
+              "probability": 0.013
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 1.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 30.800000000000004,
+          "expected_gap_change": 2340.634167696885,
+          "cvar95_change": 2850.0,
+          "worsened_count": 3080,
+          "improved_count": 0,
+          "unchanged_count": 6920
+        },
+        {
+          "scenario_id": "MAC-004",
+          "scenario": "Banking disruption",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 14,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 13552.62,
+          "conditional_funding_gap": 13552.62,
+          "var90": 13500.0,
+          "var95": 14100.0,
+          "var99": 14100.0,
+          "cvar90": 14026.199999999999,
+          "cvar95": 14100.0,
+          "cvar99": 14100.0,
+          "worst_funding_gap": 14100.0,
+          "tail_loss_concentration_pct": 5.201946191954028,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 1.0,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 30.800000000000004,
+          "expected_gap_change": 5617.12963338616,
+          "cvar95_change": 600.0,
+          "worsened_count": 3080,
+          "improved_count": 0,
+          "unchanged_count": 6920
+        },
+        {
+          "scenario_id": "MAC-005",
+          "scenario": "Family income shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": -30,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.692,
+          "expected_funding_gap": 7935.490366613841,
+          "conditional_funding_gap": 11467.471628054682,
+          "var90": 13500.0,
+          "var95": 13500.0,
+          "var99": 13500.0,
+          "cvar90": 13500.0,
+          "cvar95": 13500.0,
+          "cvar99": 13500.0,
+          "worst_funding_gap": 13500.0,
+          "tail_loss_concentration_pct": 8.506090598255364,
+          "shortfall_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3080,
+              "probability": 0.308
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 266,
+              "probability": 0.0266
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 319,
+              "probability": 0.0319
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.692,
+          "fully_funded_probability": 0.308,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.308,
+            "shortfall_only": 0.692,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-006",
+          "scenario": "Combined stress",
+          "fx_shock_pct": 10,
+          "expense_shock_pct": 5,
+          "funding_shock_pct": -20,
+          "transfer_delay_days": 7,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 14632.8375,
+          "conditional_funding_gap": 14632.8375,
+          "var90": 14925.0,
+          "var95": 14925.0,
+          "var99": 14925.0,
+          "cvar90": 14925.0,
+          "cvar95": 14925.0,
+          "cvar99": 14924.999999999998,
+          "worst_funding_gap": 14925.0,
+          "tail_loss_concentration_pct": 5.099831116145451,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0171,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0171,
+            "lower": 0.014738184787739424,
+            "upper": 0.01983268083866003,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.9829,
+            "transfer_failure_only": 0.0,
+            "both": 0.0171
+          },
+          "risk_change_pp": 30.800000000000004,
+          "expected_gap_change": 6697.347133386159,
+          "cvar95_change": 1425.0,
+          "worsened_count": 3080,
+          "improved_count": 0,
+          "unchanged_count": 6920
+        },
+        {
+          "scenario_id": "MAC-007",
+          "scenario": "Severe combined crisis",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 15,
+          "funding_shock_pct": -40,
+          "transfer_delay_days": 21,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 18424.6005,
+          "conditional_funding_gap": 18424.6005,
+          "var90": 18465.0,
+          "var95": 20190.0,
+          "var99": 20190.0,
+          "cvar90": 19977.825,
+          "cvar95": 20190.0,
+          "cvar99": 20190.0,
+          "worst_funding_gap": 20190.0,
+          "tail_loss_concentration_pct": 5.479087592699771,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 10000,
+              "probability": 1.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.3928,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.3928,
+            "lower": 0.3832709797076114,
+            "upper": 0.4024113495430615,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.6072,
+            "transfer_failure_only": 0.0,
+            "both": 0.3928
+          },
+          "risk_change_pp": 30.800000000000004,
+          "expected_gap_change": 10489.110133386159,
+          "cvar95_change": 6690.0,
+          "worsened_count": 3080,
+          "improved_count": 0,
+          "unchanged_count": 6920
+        },
+        {
+          "scenario_id": "MAC-008",
+          "scenario": "Favorable currency movement",
+          "fx_shock_pct": -10,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 0.692,
+          "expected_funding_gap": 7935.490366613841,
+          "conditional_funding_gap": 11467.471628054682,
+          "var90": 13500.0,
+          "var95": 13500.0,
+          "var99": 13500.0,
+          "cvar90": 13500.0,
+          "cvar95": 13500.0,
+          "cvar99": 13500.0,
+          "worst_funding_gap": 13500.0,
+          "tail_loss_concentration_pct": 8.506090598255364,
+          "shortfall_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 3080,
+              "probability": 0.308
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 266,
+              "probability": 0.0266
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 319,
+              "probability": 0.0319
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 6335,
+              "probability": 0.6335
+            },
+            {
+              "category": "Over $25,000",
+              "count": 0,
+              "probability": 0.0
+            }
+          ],
+          "transfer_failure_probability": 0.0,
+          "financial_risk_probability": 0.692,
+          "fully_funded_probability": 0.308,
+          "transfer_failure_confidence_interval": {
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.00038399837067659557,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 0.692,
+            "lower": 0.6828792113257258,
+            "upper": 0.7009733332999342,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.308,
+            "shortfall_only": 0.692,
+            "transfer_failure_only": 0.0,
+            "both": 0.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        }
+      ]
+    },
+    {
+      "customer_id": "CUS-006",
+      "name": "Structurally underfunded student",
+      "currency": "INR",
+      "simulations": 10000,
+      "seed": 42,
+      "scenario_count": 9,
+      "baseline_risk": 1.0,
+      "baseline_expected_gap": 29729.950297553878,
+      "baseline_cvar95": 33091.05618504792,
+      "worst_scenario": "Severe combined crisis",
+      "worst_scenario_id": "MAC-007",
+      "worst_risk": 1.0,
+      "worst_expected_gap": 34409.95029755388,
+      "worst_adverse_scenario": "Severe combined crisis",
+      "worst_adverse_risk": 1.0,
+      "maximum_risk_increase_pp": 0.0,
+      "maximum_expected_gap_increase": 4680.0,
+      "worst_tail_scenario": "Severe combined crisis",
+      "maximum_cvar95": 37771.05618504793,
+      "risk_threshold": 0.05,
+      "safe_scenario_count": 0,
+      "resilience_score": 0.0,
+      "equal_weight_scenario_risk": 1.0,
+      "scenarios": [
+        {
+          "scenario_id": "MAC-000",
+          "scenario": "Baseline",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29729.950297553878,
+          "conditional_funding_gap": 29729.950297553878,
+          "var90": 31824.08899817,
+          "var95": 32555.11004291,
+          "var99": 33472.44356227,
+          "cvar90": 32626.90897572026,
+          "cvar95": 33091.05618504792,
+          "cvar99": 33731.427311055406,
+          "worst_funding_gap": 34138.24626941,
+          "tail_loss_concentration_pct": 5.565272705445893,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-001",
+          "scenario": "Moderate depreciation",
+          "fx_shock_pct": 5,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29729.950297553878,
+          "conditional_funding_gap": 29729.950297553878,
+          "var90": 31824.08899817,
+          "var95": 32555.11004291,
+          "var99": 33472.44356227,
+          "cvar90": 32626.90897572026,
+          "cvar95": 33091.05618504792,
+          "cvar99": 33731.427311055406,
+          "worst_funding_gap": 34138.24626941,
+          "tail_loss_concentration_pct": 5.565272705445893,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-002",
+          "scenario": "Severe depreciation",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29729.950297553878,
+          "conditional_funding_gap": 29729.950297553878,
+          "var90": 31824.08899817,
+          "var95": 32555.11004291,
+          "var99": 33472.44356227,
+          "cvar90": 32626.90897572026,
+          "cvar95": 33091.05618504792,
+          "cvar99": 33731.427311055406,
+          "worst_funding_gap": 34138.24626941,
+          "tail_loss_concentration_pct": 5.565272705445893,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-003",
+          "scenario": "Inflation shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 10,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 32849.95029755388,
+          "conditional_funding_gap": 32849.95029755388,
+          "var90": 34944.08899817,
+          "var95": 35675.11004291,
+          "var99": 36592.44356227,
+          "cvar90": 35746.90897572026,
+          "cvar95": 36211.05618504792,
+          "cvar99": 36851.427311055406,
+          "worst_funding_gap": 37258.24626941,
+          "tail_loss_concentration_pct": 5.511584622967348,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 3120.0,
+          "cvar95_change": 3120.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-004",
+          "scenario": "Banking disruption",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 14,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29729.950297553878,
+          "conditional_funding_gap": 29729.950297553878,
+          "var90": 31824.08899817,
+          "var95": 32555.11004291,
+          "var99": 33472.44356227,
+          "cvar90": 32626.90897572026,
+          "cvar95": 33091.05618504792,
+          "cvar99": 33731.427311055406,
+          "worst_funding_gap": 34138.24626941,
+          "tail_loss_concentration_pct": 5.565272705445893,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-005",
+          "scenario": "Family income shock",
+          "fx_shock_pct": 0.0,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": -30,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29729.950297553878,
+          "conditional_funding_gap": 29729.950297553878,
+          "var90": 31824.08899817,
+          "var95": 32555.11004291,
+          "var99": 33472.44356227,
+          "cvar90": 32626.90897572026,
+          "cvar95": 33091.05618504792,
+          "cvar99": 33731.427311055406,
+          "worst_funding_gap": 34138.24626941,
+          "tail_loss_concentration_pct": 5.565272705445893,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 0.0,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-006",
+          "scenario": "Combined stress",
+          "fx_shock_pct": 10,
+          "expense_shock_pct": 5,
+          "funding_shock_pct": -20,
+          "transfer_delay_days": 7,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 31289.950297553878,
+          "conditional_funding_gap": 31289.950297553878,
+          "var90": 33384.08899817,
+          "var95": 34115.11004291,
+          "var99": 35032.44356227,
+          "cvar90": 34186.90897572026,
+          "cvar95": 34651.05618504792,
+          "cvar99": 35291.4273110554,
+          "worst_funding_gap": 35698.24626941,
+          "tail_loss_concentration_pct": 5.537090320619142,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 1560.0,
+          "cvar95_change": 1560.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-007",
+          "scenario": "Severe combined crisis",
+          "fx_shock_pct": 20,
+          "expense_shock_pct": 15,
+          "funding_shock_pct": -40,
+          "transfer_delay_days": 21,
+          "affected_funding_events": 0,
+          "affected_expense_events": 7,
+          "transfer_delayed": true,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 34409.95029755388,
+          "conditional_funding_gap": 34409.95029755388,
+          "var90": 36504.08899817,
+          "var95": 37235.11004291,
+          "var99": 38152.44356227,
+          "cvar90": 37306.90897572026,
+          "cvar95": 37771.05618504793,
+          "cvar99": 38411.427311055406,
+          "worst_funding_gap": 38818.24626941,
+          "tail_loss_concentration_pct": 5.488391563839746,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Over $25,000",
+              "count": 10000,
+              "probability": 1.0
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": 4680.0,
+          "cvar95_change": 4680.000000000007,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        },
+        {
+          "scenario_id": "MAC-008",
+          "scenario": "Favorable currency movement",
+          "fx_shock_pct": -10,
+          "expense_shock_pct": 0.0,
+          "funding_shock_pct": 0.0,
+          "transfer_delay_days": 0,
+          "affected_funding_events": 0,
+          "affected_expense_events": 0,
+          "transfer_delayed": false,
+          "simulations": 10000,
+          "seed": 42,
+          "shortfall_probability": 1.0,
+          "expected_funding_gap": 29728.57029755388,
+          "conditional_funding_gap": 29728.57029755388,
+          "var90": 31824.08899817,
+          "var95": 32555.11004291,
+          "var99": 33472.44356227,
+          "cvar90": 32626.90897572026,
+          "cvar95": 33091.05618504792,
+          "cvar99": 33731.427311055406,
+          "worst_funding_gap": 34138.24626941,
+          "tail_loss_concentration_pct": 5.5655310453612215,
+          "shortfall_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "severity_distribution": [
+            {
+              "category": "No funding gap",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "Up to $1,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$1,000-$5,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$5,000-$10,000",
+              "count": 0,
+              "probability": 0.0
+            },
+            {
+              "category": "$10,000-$25,000",
+              "count": 2,
+              "probability": 0.0002
+            },
+            {
+              "category": "Over $25,000",
+              "count": 9998,
+              "probability": 0.9998
+            }
+          ],
+          "transfer_failure_probability": 1.0,
+          "financial_risk_probability": 1.0,
+          "fully_funded_probability": 0.0,
+          "transfer_failure_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "financial_risk_confidence_interval": {
+            "estimate": 1.0,
+            "lower": 0.9996160016293234,
+            "upper": 1.0,
+            "confidence": 0.95,
+            "trials": 10000
+          },
+          "risk_overlap": {
+            "neither": 0.0,
+            "shortfall_only": 0.0,
+            "transfer_failure_only": 0.0,
+            "both": 1.0
+          },
+          "risk_change_pp": 0.0,
+          "expected_gap_change": -1.3799999999973807,
+          "cvar95_change": 0.0,
+          "worsened_count": 0,
+          "improved_count": 0,
+          "unchanged_count": 10000
+        }
+      ]
+    }
+  ],
+  "scenario_summary": [
+    {
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "equal_weight_mean_risk": 0.5266333333333333,
+      "equal_weight_mean_expected_gap": 8787.888617074435,
+      "equal_weight_mean_cvar95": 13059.483106754276,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 1
+    },
+    {
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "equal_weight_mean_risk": 0.5681833333333334,
+      "equal_weight_mean_expected_gap": 8949.54069861978,
+      "equal_weight_mean_cvar95": 15819.924280332962,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 1
+    },
+    {
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "equal_weight_mean_risk": 0.7910166666666667,
+      "equal_weight_mean_expected_gap": 11239.76971938194,
+      "equal_weight_mean_cvar95": 17166.944173864915,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 1
+    },
+    {
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "equal_weight_mean_risk": 0.8625333333333334,
+      "equal_weight_mean_expected_gap": 10831.469368548438,
+      "equal_weight_mean_cvar95": 15811.2021919019,
+      "customers_above_threshold": 6,
+      "customers_with_all_draws_at_risk": 5
+    },
+    {
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "equal_weight_mean_risk": 0.8333333333333334,
+      "equal_weight_mean_expected_gap": 18976.240918020834,
+      "equal_weight_mean_cvar95": 19789.360066078432,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 5
+    },
+    {
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "equal_weight_mean_risk": 0.5266333333333333,
+      "equal_weight_mean_expected_gap": 8787.888617074435,
+      "equal_weight_mean_cvar95": 13059.483106754276,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 1
+    },
+    {
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "equal_weight_mean_risk": 0.8333333333333334,
+      "equal_weight_mean_expected_gap": 19646.777490389595,
+      "equal_weight_mean_cvar95": 20998.861513453678,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 5
+    },
+    {
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "equal_weight_mean_risk": 1.0,
+      "equal_weight_mean_expected_gap": 23655.023308419375,
+      "equal_weight_mean_cvar95": 25606.337874049175,
+      "customers_above_threshold": 6,
+      "customers_with_all_draws_at_risk": 6
+    },
+    {
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "equal_weight_mean_risk": 0.46745,
+      "equal_weight_mean_expected_gap": 8730.289666795474,
+      "equal_weight_mean_cvar95": 12270.54259501955,
+      "customers_above_threshold": 5,
+      "customers_with_all_draws_at_risk": 1
+    }
+  ],
+  "matrix": [
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "financial_risk_probability": 0.6936,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 14271.810366613841,
+      "transfer_failure_probability": 0.0051,
+      "var95": 23500.0,
+      "cvar95": 23500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "financial_risk_probability": 0.7113,
+      "risk_change_pp": 1.770000000000005,
+      "expected_funding_gap": 14285.382435761248,
+      "transfer_failure_probability": 0.0643,
+      "var95": 23500.0,
+      "cvar95": 23500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "financial_risk_probability": 0.9646,
+      "risk_change_pp": 27.1,
+      "expected_funding_gap": 14642.381675319952,
+      "transfer_failure_probability": 0.8753,
+      "var95": 23500.0,
+      "cvar95": 24390.15826273198,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.64,
+      "expected_funding_gap": 16615.744534310725,
+      "transfer_failure_probability": 0.0051,
+      "var95": 26350.0,
+      "cvar95": 26350.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.64,
+      "expected_funding_gap": 23552.62,
+      "transfer_failure_probability": 0.0051,
+      "var95": 24100.0,
+      "cvar95": 24100.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "financial_risk_probability": 0.6936,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 14271.810366613841,
+      "transfer_failure_probability": 0.0051,
+      "var95": 23500.0,
+      "cvar95": 23500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.64,
+      "expected_funding_gap": 24632.8375,
+      "transfer_failure_probability": 0.2909,
+      "var95": 24925.0,
+      "cvar95": 24925.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.64,
+      "expected_funding_gap": 28465.187413136602,
+      "transfer_failure_probability": 0.8753,
+      "var95": 30190.0,
+      "cvar95": 30517.358262731977,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-001",
+      "customer_name": "Deadline-sensitive student",
+      "currency": "TWD",
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "financial_risk_probability": 0.692,
+      "risk_change_pp": -0.16000000000000458,
+      "expected_funding_gap": 14270.490366613842,
+      "transfer_failure_probability": 0.0,
+      "var95": 23500.0,
+      "cvar95": 23500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "financial_risk_probability": 0.4483,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 411.91059855492597,
+      "transfer_failure_probability": 0.4245,
+      "var95": 300.0,
+      "cvar95": 5860.0046565832945,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "financial_risk_probability": 0.6795,
+      "risk_change_pp": 23.12,
+      "expected_funding_gap": 1368.1310186795868,
+      "transfer_failure_probability": 0.6652,
+      "var95": 3424.57233069,
+      "cvar95": 22422.651698055404,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "financial_risk_probability": 0.9741,
+      "risk_change_pp": 52.580000000000005,
+      "expected_funding_gap": 13683.454983992246,
+      "transfer_failure_probability": 0.9727,
+      "var95": 26200.0,
+      "cvar95": 27514.612796515157,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 55.17000000000001,
+      "expected_funding_gap": 2632.016429538736,
+      "transfer_failure_probability": 0.4245,
+      "var95": 3630.0,
+      "cvar95": 9080.319167469035,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 55.17000000000001,
+      "expected_funding_gap": 23522.255210571133,
+      "transfer_failure_probability": 0.4245,
+      "var95": 23500.0,
+      "cvar95": 23945.104211422684,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "financial_risk_probability": 0.4483,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 411.91059855492597,
+      "transfer_failure_probability": 0.4245,
+      "var95": 300.0,
+      "cvar95": 5860.0046565832945,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 55.17000000000001,
+      "expected_funding_gap": 23975.039644783705,
+      "transfer_failure_probability": 0.8284,
+      "var95": 27760.0,
+      "cvar95": 28142.11289567414,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 55.17000000000001,
+      "expected_funding_gap": 29430.801139825762,
+      "transfer_failure_probability": 0.9727,
+      "var95": 30880.0,
+      "cvar95": 32194.61279651516,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-002",
+      "customer_name": "Currency-sensitive student",
+      "currency": "JPY",
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "financial_risk_probability": 0.0948,
+      "risk_change_pp": -35.35,
+      "expected_funding_gap": 69.01689688115,
+      "transfer_failure_probability": 0.0568,
+      "var95": 300.0,
+      "cvar95": 1126.3615861749392,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "financial_risk_probability": 0.3259,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 378.170073110126,
+      "transfer_failure_probability": 0.0,
+      "var95": 1978.13355556,
+      "cvar95": 2405.8377988944394,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "financial_risk_probability": 0.326,
+      "risk_change_pp": 0.009999999999998899,
+      "expected_funding_gap": 378.200073110126,
+      "transfer_failure_probability": 0.0001,
+      "var95": 1978.13355556,
+      "cvar95": 2405.8377988944394,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "financial_risk_probability": 0.997,
+      "risk_change_pp": 67.11,
+      "expected_funding_gap": 1354.8539871707849,
+      "transfer_failure_probability": 0.9959,
+      "var95": 4078.13355556,
+      "cvar95": 4505.83779889444,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 67.41,
+      "expected_funding_gap": 2378.460415576563,
+      "transfer_failure_probability": 0.0,
+      "var95": 5098.13355556,
+      "cvar95": 5525.837798894439,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 67.41,
+      "expected_funding_gap": 23500.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 23500.0,
+      "cvar95": 23500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "financial_risk_probability": 0.3259,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 378.170073110126,
+      "transfer_failure_probability": 0.0,
+      "var95": 1978.13355556,
+      "cvar95": 2405.8377988944394,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 67.41,
+      "expected_funding_gap": 23350.0,
+      "transfer_failure_probability": 0.0595,
+      "var95": 23350.0,
+      "cvar95": 23350.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 67.41,
+      "expected_funding_gap": 27775.0,
+      "transfer_failure_probability": 0.9959,
+      "var95": 27775.0,
+      "cvar95": 27775.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-003",
+      "customer_name": "Emergency-sensitive student",
+      "currency": "INR",
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "financial_risk_probability": 0.3259,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 378.170073110126,
+      "transfer_failure_probability": 0.0,
+      "var95": 1978.13355556,
+      "cvar95": 2405.8377988944394,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "financial_risk_probability": 0.1752,
+      "risk_change_pp": 17.52,
+      "expected_funding_gap": 236.52,
+      "transfer_failure_probability": 0.0,
+      "var95": 1350.0,
+      "cvar95": 1350.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 100.0,
+      "expected_funding_gap": 3424.6005,
+      "transfer_failure_probability": 0.0,
+      "var95": 5190.0,
+      "cvar95": 5190.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-004",
+      "customer_name": "Financially resilient student",
+      "currency": "KRW",
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "financial_risk_probability": 0.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 0.0,
+      "transfer_failure_probability": 0.0,
+      "var95": 0.0,
+      "cvar95": 0.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "financial_risk_probability": 0.692,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 7935.490366613841,
+      "transfer_failure_probability": 0.0,
+      "var95": 13500.0,
+      "cvar95": 13500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "financial_risk_probability": 0.6923,
+      "risk_change_pp": 0.030000000000007798,
+      "expected_funding_gap": 7935.580366613841,
+      "transfer_failure_probability": 0.001,
+      "var95": 13500.0,
+      "cvar95": 13500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "financial_risk_probability": 0.8104,
+      "risk_change_pp": 11.840000000000007,
+      "expected_funding_gap": 8027.977372254779,
+      "transfer_failure_probability": 0.3928,
+      "var95": 13500.0,
+      "cvar95": 13500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.800000000000004,
+      "expected_funding_gap": 10276.124534310726,
+      "transfer_failure_probability": 0.0,
+      "var95": 16350.0,
+      "cvar95": 16350.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.800000000000004,
+      "expected_funding_gap": 13552.62,
+      "transfer_failure_probability": 0.0,
+      "var95": 14100.0,
+      "cvar95": 14100.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "financial_risk_probability": 0.692,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 7935.490366613841,
+      "transfer_failure_probability": 0.0,
+      "var95": 13500.0,
+      "cvar95": 13500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.800000000000004,
+      "expected_funding_gap": 14632.8375,
+      "transfer_failure_probability": 0.0171,
+      "var95": 14925.0,
+      "cvar95": 14925.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 30.800000000000004,
+      "expected_funding_gap": 18424.6005,
+      "transfer_failure_probability": 0.3928,
+      "var95": 20190.0,
+      "cvar95": 20190.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-005",
+      "customer_name": "Scholarship-supported student",
+      "currency": "TWD",
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "financial_risk_probability": 0.692,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 7935.490366613841,
+      "transfer_failure_probability": 0.0,
+      "var95": 13500.0,
+      "cvar95": 13500.0,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-000",
+      "scenario": "Baseline",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 29729.950297553878,
+      "transfer_failure_probability": 1.0,
+      "var95": 32555.11004291,
+      "cvar95": 33091.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-001",
+      "scenario": "Moderate depreciation",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 29729.950297553878,
+      "transfer_failure_probability": 1.0,
+      "var95": 32555.11004291,
+      "cvar95": 33091.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-002",
+      "scenario": "Severe depreciation",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 29729.950297553878,
+      "transfer_failure_probability": 1.0,
+      "var95": 32555.11004291,
+      "cvar95": 33091.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-003",
+      "scenario": "Inflation shock",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 32849.95029755388,
+      "transfer_failure_probability": 1.0,
+      "var95": 35675.11004291,
+      "cvar95": 36211.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-004",
+      "scenario": "Banking disruption",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 29729.950297553878,
+      "transfer_failure_probability": 1.0,
+      "var95": 32555.11004291,
+      "cvar95": 33091.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-005",
+      "scenario": "Family income shock",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 29729.950297553878,
+      "transfer_failure_probability": 1.0,
+      "var95": 32555.11004291,
+      "cvar95": 33091.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-006",
+      "scenario": "Combined stress",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 31289.950297553878,
+      "transfer_failure_probability": 1.0,
+      "var95": 34115.11004291,
+      "cvar95": 34651.05618504792,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-007",
+      "scenario": "Severe combined crisis",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 34409.95029755388,
+      "transfer_failure_probability": 1.0,
+      "var95": 37235.11004291,
+      "cvar95": 37771.05618504793,
+      "affected_funding_events": 0
+    },
+    {
+      "customer_id": "CUS-006",
+      "customer_name": "Structurally underfunded student",
+      "currency": "INR",
+      "scenario_id": "MAC-008",
+      "scenario": "Favorable currency movement",
+      "financial_risk_probability": 1.0,
+      "risk_change_pp": 0.0,
+      "expected_funding_gap": 29728.57029755388,
+      "transfer_failure_probability": 1.0,
+      "var95": 32555.11004291,
+      "cvar95": 33091.05618504792,
+      "affected_funding_events": 0
+    }
+  ]
+}
