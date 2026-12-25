@@ -1,0 +1,11 @@
+date,name,kind,amount,exchange_rate,home_change,usd_change,home_balance,usd_balance,fees,shortfall,status
+2027-01-02,Family transfer,transfer,28000,1400.0,-39411000.0,28000,40589000.0,58000.0,211000.0,0.0,PROCESSED
+2027-01-05,Quarterly tuition,expense,27000,,0.0,-27000,40589000.0,31000.0,0.0,0.0,PROCESSED
+2027-01-10,January rent,expense,1500,,0.0,-1500,40589000.0,29500.0,0.0,0.0,PROCESSED
+2027-01-25,January living expenses,expense,600,,0.0,-600,40589000.0,28900.0,0.0,0.0,PROCESSED
+2027-02-01,February rent,expense,1500,,0.0,-1500,40589000.0,27400.0,0.0,0.0,PROCESSED
+2027-02-15,Emergency expense,expense,2500,,0.0,-2500,40589000.0,24900.0,0.0,0.0,PROCESSED
+2027-02-25,February living expenses,expense,600,,0.0,-600,40589000.0,24300.0,0.0,0.0,PROCESSED
+2027-03-01,Family transfer,transfer,5000,1400.0,-7050000.0,5000,33539000.0,29300.0,50000.0,0.0,PROCESSED
+2027-03-02,March rent,expense,1500,,0.0,-1500,33539000.0,27800.0,0.0,0.0,PROCESSED
+2027-03-25,March living expenses,expense,600,,0.0,-600,33539000.0,27200.0,0.0,0.0,PROCESSED
