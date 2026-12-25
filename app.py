@@ -1,5 +1,5 @@
 """
-BorderWise V4.0
+BorderWise V5.0
 Cross-border financial intelligence platform.
 """
 
@@ -25,6 +25,7 @@ from engine.cashflow import (
 
 from data.demo_profiles import taiwan_student
 from ui.risk_intelligence import render_risk_intelligence
+from ui.decision_intelligence import render_decision_intelligence
 
 
 # --------------------------------------------------
@@ -93,6 +94,7 @@ with st.sidebar:
             "Currency Risk Lab",
             "Cash Flow Planner",
             "Risk Intelligence",
+            "Decision Intelligence",
             "Methodology"
         ]
     )
@@ -774,6 +776,27 @@ elif page == "Risk Intelligence":
     )
 
 
+elif page == "Decision Intelligence":
+
+    simulation_events = [
+        replace(
+            event,
+            exchange_rate=exchange_rate,
+            markup_pct=markup,
+            fixed_fee=fixed_fee
+        )
+        if event.kind == "transfer"
+        else event
+        for event in taiwan_student()["events"]
+    ]
+
+    render_decision_intelligence(
+        initial_home,
+        initial_usd,
+        simulation_events
+    )
+
+
 elif page == "Methodology":
 
     st.title("Methodology and transparency")
@@ -892,6 +915,6 @@ probability after adding a starting USD reserve.
 st.divider()
 
 st.caption(
-    "BorderWise V4.0 | Global FinTech Challenge 2026 "
+    "BorderWise V5.0 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )
