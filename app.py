@@ -1,5 +1,5 @@
 """
-BorderWise V5.0
+BorderWise V6.0
 Cross-border financial intelligence platform.
 """
 
@@ -26,6 +26,12 @@ from engine.cashflow import (
 from data.demo_profiles import taiwan_student
 from ui.risk_intelligence import render_risk_intelligence
 from ui.decision_intelligence import render_decision_intelligence
+from ui.branding import (
+    render_sidebar_brand,
+    render_hero,
+    render_demo_case,
+    render_feature_guide,
+)
 
 
 # --------------------------------------------------
@@ -84,8 +90,7 @@ def chart_style(fig):
 # --------------------------------------------------
 
 with st.sidebar:
-    st.title("🌐 BorderWise")
-    st.caption("Cross-border financial intelligence")
+    render_sidebar_brand()
 
     page = st.radio(
         "Navigation",
@@ -340,9 +345,16 @@ if page == "Overview":
         "January–March 2027 | Illustrative profile"
     )
 
-    st.markdown(
-        "### Your education crosses borders. "
-        "Your financial planning should too."
+    render_hero()
+
+    render_demo_case()
+
+    st.divider()
+
+    st.subheader("Your active financial scenario")
+    st.caption(
+        "The following assessment responds to "
+        "your current sidebar inputs."
     )
 
     c1, c2, c3, c4 = st.columns(4)
@@ -407,12 +419,13 @@ if page == "Overview":
             names="category",
             values="amount",
             hole=0.58,
-            color_discrete_sequence=[
-                "#2563EB",
-                "#64748B",
-                "#93C5FD",
-                "#D97706"
-            ]
+            color="category",
+            color_discrete_map={
+                "Tuition": "#2563EB",
+                "Housing": "#64748B",
+                "Living expenses": "#93C5FD",
+                "Emergency": "#D97706"
+            }
         )
 
         st.plotly_chart(
@@ -443,6 +456,10 @@ if page == "Overview":
             "modeled USD gaps, but does not necessarily "
             "resolve failed home-currency transfers."
         )
+
+
+    st.divider()
+    render_feature_guide()
 
 
 # --------------------------------------------------
@@ -915,6 +932,6 @@ probability after adding a starting USD reserve.
 st.divider()
 
 st.caption(
-    "BorderWise V5.0 | Global FinTech Challenge 2026 "
+    "BorderWise V6.0 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )
