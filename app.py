@@ -1,5 +1,5 @@
 """
-BorderWise V9.4
+BorderWise V10.4
 Cross-border financial intelligence platform.
 """
 
@@ -26,6 +26,7 @@ from engine.cashflow import (
 from data.demo_profiles import taiwan_student
 from ui.risk_intelligence import render_risk_intelligence
 from ui.macro_intelligence import render_macro_intelligence
+from ui.education_intelligence import render_education_intelligence
 from ui.decision_intelligence import render_decision_intelligence
 from ui.branding import (
     render_sidebar_brand,
@@ -102,6 +103,7 @@ with st.sidebar:
             "Risk Intelligence",
             "Decision Intelligence",
             "Macroeconomic Intelligence",
+            "Education Investment Intelligence",
             "Methodology"
         ]
     )
@@ -838,6 +840,11 @@ elif page == "Macroeconomic Intelligence":
     )
 
 
+elif page == "Education Investment Intelligence":
+
+    render_education_intelligence()
+
+
 elif page == "Methodology":
 
     st.title("Methodology and transparency")
@@ -969,12 +976,35 @@ These experiments are not calibrated economic
 forecasts or evidence of real customer outcomes.
     """)
 
+    st.subheader("Education investment intelligence")
+
+    st.markdown("""
+**M17 | Investment mathematics**
+
+Evaluates incremental cash flows using net present
+value, internal rate of return, return on investment
+and discounted payback.
+
+**M18 | Education pathway modeling**
+
+Compares education costs, scholarships, expected
+career earnings and alternative earnings over a
+common evaluation horizon.
+
+**M19 | Investment sensitivity and thresholds**
+
+Calculates economic break-even earnings, employment
+probability, education costs and scholarship requirements.
+These thresholds are conditional on model assumptions,
+not affordability or borrowing recommendations.
+    """)
+
     st.subheader("Engineering validation")
 
     st.write(
-        "The V9.3 macroeconomic intelligence checkpoint "
-        "passed 295 automated tests during local "
-        "development. V9.4 extends its dashboard."
+        "The V10.3 education investment engine checkpoint "
+        "passed 423 automated tests during local development. "
+        "V10.4 integrates its interactive dashboard."
     )
 
     st.subheader("Model limitations")
@@ -1004,6 +1034,6 @@ forecasts or evidence of real customer outcomes.
 st.divider()
 
 st.caption(
-    "BorderWise V9.4 | Global FinTech Challenge 2026 "
+    "BorderWise V10.4 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )

@@ -242,6 +242,13 @@ def render_feature_guide():
             "and customer stress-testing research."
         )
 
+    with st.container(border=True):
+        st.markdown("**06 | Education Investment Intelligence**")
+        st.caption(
+            "Compare education pathways, career earnings, "
+            "investment returns and economic break-even thresholds."
+        )
+
     st.caption(
         "Select a module using the sidebar navigation."
     )
