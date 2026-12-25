@@ -179,7 +179,7 @@ def render_demo_case():
 
     st.plotly_chart(
         fig,
-        use_container_width=True,
+        width="stretch",
         key="branding_reference_demo",
     )
 

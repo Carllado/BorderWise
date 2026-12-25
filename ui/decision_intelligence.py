@@ -271,7 +271,7 @@ def render_decision_intelligence(
     st.dataframe(
         table,
         hide_index=True,
-        use_container_width=True,
+        width="stretch",
         column_config={
             "strategy": "Strategy",
             "advance_days": "Days earlier",
@@ -339,7 +339,7 @@ def render_decision_intelligence(
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     with c2:
@@ -372,7 +372,7 @@ def render_decision_intelligence(
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     st.subheader("Financial strategy trade-offs")
@@ -429,7 +429,7 @@ def render_decision_intelligence(
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.caption(

@@ -1,5 +1,5 @@
 """
-BorderWise V6.0
+BorderWise V8.4
 Cross-border financial intelligence platform.
 """
 
@@ -304,7 +304,7 @@ def liquidity_chart():
 
     st.plotly_chart(
         chart_style(fig),
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -430,7 +430,7 @@ if page == "Overview":
 
         st.plotly_chart(
             chart_style(fig),
-            use_container_width=True
+            width="stretch"
         )
 
     with right:
@@ -613,7 +613,7 @@ elif page == "Currency Risk Lab":
 
     st.plotly_chart(
         chart_style(fig),
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Transfer cost breakdown")
@@ -634,7 +634,7 @@ elif page == "Currency Risk Lab":
             ]
         }),
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     st.caption(
@@ -697,7 +697,7 @@ elif page == "Cash Flow Planner":
 
     st.plotly_chart(
         chart_style(fig),
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Payment and transfer timeline")
@@ -720,7 +720,7 @@ elif page == "Cash Flow Planner":
     st.dataframe(
         display,
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     st.download_button(
@@ -757,13 +757,13 @@ elif page == "Cash Flow Planner":
 
     st.plotly_chart(
         chart_style(fig),
-        use_container_width=True
+        width="stretch"
     )
 
     st.dataframe(
         stress,
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -897,12 +897,37 @@ probability after adding a starting USD reserve.
         "predictions of real financial outcomes."
     )
 
+    st.subheader("Advanced financial intelligence")
+
+    st.markdown("""
+**M11 | Advanced quantitative risk**
+
+Measures expected maximum funding gaps, empirical
+Value at Risk, Conditional Value at Risk and
+Monte Carlo sampling confidence intervals.
+
+**M12 | Controlled risk attribution**
+
+Replays paired scenarios while neutralizing selected
+uncertainty factors. Individual effects are not
+necessarily additive.
+
+**M13 | Customer simulation laboratory**
+
+Evaluates six synthetic financial profiles across
+different funding vulnerabilities and compares
+available financial interventions.
+
+Synthetic experiments validate model behavior,
+not real-world customer outcomes or market demand.
+    """)
+
     st.subheader("Engineering validation")
 
     st.write(
-        "The V1.0 and V2.0 financial engines "
-        "passed 51 automated tests during "
-        "local development."
+        "The V8.3 financial intelligence checkpoint "
+        "passed 207 automated tests during local "
+        "development. V8.4 extends its dashboard."
     )
 
     st.subheader("Model limitations")
@@ -932,6 +957,6 @@ probability after adding a starting USD reserve.
 st.divider()
 
 st.caption(
-    "BorderWise V6.0 | Global FinTech Challenge 2026 "
+    "BorderWise V8.4 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )

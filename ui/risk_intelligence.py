@@ -1,4 +1,4 @@
-"""BorderWise V4.0 probabilistic risk dashboard."""
+"""BorderWise V8.4 probabilistic risk dashboard."""
 
 from dataclasses import replace
 from time import perf_counter
@@ -8,6 +8,12 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+
+from ui.advanced_intelligence import (
+    render_advanced_risk,
+    render_risk_attribution,
+    render_customer_lab
+)
 
 from engine.monte_carlo import (
     SimulationConfig,
@@ -256,7 +262,7 @@ def render_risk_intelligence(
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     with right:
@@ -288,7 +294,7 @@ def render_risk_intelligence(
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     st.subheader("Financial resilience")
@@ -357,7 +363,7 @@ def render_risk_intelligence(
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     st.subheader("Reserve sensitivity analysis")
@@ -422,15 +428,41 @@ def render_risk_intelligence(
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
+
+    st.divider()
+
+    st.header("Advanced Financial Intelligence")
+
+    advanced_tab, attribution_tab, customer_tab = st.tabs([
+        "Quantitative Risk",
+        "Risk Attribution",
+        "Customer Simulation Lab"
+    ])
+
+    with advanced_tab:
+        render_advanced_risk(result)
+
+    with attribution_tab:
+        render_risk_attribution(
+            initial_home,
+            initial_usd,
+            events,
+            config
+        )
+
+    with customer_tab:
+        render_customer_lab()
+
+    st.divider()
 
     st.subheader("Simulation data")
 
     st.dataframe(
         df.head(100),
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     st.download_button(
