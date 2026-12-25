@@ -256,6 +256,13 @@ def render_feature_guide():
             "transfer timing and household financial reserves."
         )
 
+    with st.container(border=True):
+        st.markdown("**08 | Education Financing Intelligence**")
+        st.caption(
+            "Evaluate education loan costs, repayment "
+            "capacity and financing resilience."
+        )
+
     st.caption(
         "Select a module using the sidebar navigation."
     )

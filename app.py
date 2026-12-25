@@ -1,5 +1,5 @@
 """
-BorderWise V11.4
+BorderWise V12.4
 Cross-border financial intelligence platform.
 """
 
@@ -28,6 +28,7 @@ from ui.risk_intelligence import render_risk_intelligence
 from ui.macro_intelligence import render_macro_intelligence
 from ui.education_intelligence import render_education_intelligence
 from ui.capital_intelligence import render_capital_intelligence
+from ui.financing_intelligence import render_financing_intelligence
 from ui.decision_intelligence import render_decision_intelligence
 from ui.branding import (
     render_sidebar_brand,
@@ -106,6 +107,7 @@ with st.sidebar:
             "Macroeconomic Intelligence",
             "Education Investment Intelligence",
             "Capital Optimization Intelligence",
+            "Education Financing Intelligence",
             "Methodology"
         ]
     )
@@ -872,6 +874,11 @@ elif page == "Capital Optimization Intelligence":
     )
 
 
+elif page == "Education Financing Intelligence":
+
+    render_financing_intelligence()
+
+
 elif page == "Methodology":
 
     st.title("Methodology and transparency")
@@ -1051,12 +1058,43 @@ Observed probabilities are conditional model estimates.
 Grid search does not guarantee a global optimum.
     """)
 
+
+    st.subheader("Education financing intelligence")
+
+    st.markdown("""
+**M23 | Education loan mathematics**
+
+Models fixed-rate amortization, origination fees,
+grace periods, additional payments, net loan
+proceeds and lifetime financing costs.
+
+**M24 | Repayment affordability and financing risk**
+
+Evaluates repayment capacity using modeled income,
+taxes, living expenses, existing debt and savings
+requirements. Separates funding sufficiency from
+repayment affordability.
+
+Evaluates eight hypothetical economic stress
+conditions and financing-adjusted investment NPV.
+
+**M25 | Customer financing laboratory**
+
+Evaluates six synthetic financial profiles across
+four hypothetical income levels and eight financing
+alternatives, producing 192 combinations and
+1,536 stress-condition evaluations.
+
+These experiments do not establish loan eligibility,
+actual repayment probabilities or lender approval.
+    """)
+
     st.subheader("Engineering validation")
 
     st.write(
-        "The V11.3 capital optimization checkpoint passed "
-        "520 automated tests during local development. "
-        "V11.4 integrates its interactive dashboard."
+        "The V12.3 financing checkpoint passed "
+        "660 automated tests during local development. "
+        "V12.4 integrates its interactive dashboard."
     )
 
     st.subheader("Model limitations")
@@ -1086,6 +1124,6 @@ Grid search does not guarantee a global optimum.
 st.divider()
 
 st.caption(
-    "BorderWise V11.4 | Global FinTech Challenge 2026 "
+    "BorderWise V12.4 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )

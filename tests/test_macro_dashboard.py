@@ -29,7 +29,7 @@ def test_macro_page_loads(macro_app):
 
 
 def test_macro_navigation(macro_app):
-    assert len(macro_app.sidebar.radio[0].options) == 9
+    assert len(macro_app.sidebar.radio[0].options) == 10
 
 
 def test_macro_title(macro_app):

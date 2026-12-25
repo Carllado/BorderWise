@@ -47,7 +47,7 @@ def test_page_loads(capital_app):
 
 
 def test_navigation(capital_app):
-    assert len(capital_app.sidebar.radio[0].options) == 9
+    assert len(capital_app.sidebar.radio[0].options) == 10
 
 
 def test_title(capital_app):
