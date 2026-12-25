@@ -1,0 +1,25 @@
+customer_id,annual_income,feasible_alternative_found,selected_financing,peak_monthly_payment,total_financing_cost,resilience_score
+CUS-001,30000,False,,,,
+CUS-001,45000,False,,,,
+CUS-001,60000,True,No borrowing,0.0,0.0,62.5
+CUS-001,80000,True,No borrowing,0.0,0.0,87.5
+CUS-002,30000,False,,,,
+CUS-002,45000,False,,,,
+CUS-002,60000,True,No borrowing,0.0,0.0,62.5
+CUS-002,80000,True,No borrowing,0.0,0.0,87.5
+CUS-003,30000,False,,,,
+CUS-003,45000,False,,,,
+CUS-003,60000,True,No borrowing,0.0,0.0,62.5
+CUS-003,80000,True,No borrowing,0.0,0.0,87.5
+CUS-004,30000,False,,,,
+CUS-004,45000,False,,,,
+CUS-004,60000,True,No borrowing,0.0,0.0,62.5
+CUS-004,80000,True,No borrowing,0.0,0.0,87.5
+CUS-005,30000,False,,,,
+CUS-005,45000,False,,,,
+CUS-005,60000,True,No borrowing,0.0,0.0,62.5
+CUS-005,80000,True,No borrowing,0.0,0.0,87.5
+CUS-006,30000,False,,,,
+CUS-006,45000,False,,,,
+CUS-006,60000,True,Accelerated repayment,214.68564456277232,1722.7954738910803,50.0
+CUS-006,80000,True,Accelerated repayment,214.68564456277232,1722.7954738910803,87.5

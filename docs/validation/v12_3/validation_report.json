@@ -1,0 +1,330 @@
+{
+  "customer_count": 6,
+  "income_scenario_count": 4,
+  "financing_alternative_count": 8,
+  "combination_count": 192,
+  "evaluation_count": 1536,
+  "structurally_underfunded_customers": 1,
+  "baseline_feasible_combinations": 94,
+  "fully_resilient_combinations": 0,
+  "customer_income_cases": 24,
+  "cases_with_feasible_alternative": 12,
+  "execution_seconds": 0.07979808398522437,
+  "assumptions": {
+    "synthetic_customers": true,
+    "annual_income_scenarios": [
+      30000,
+      45000,
+      60000,
+      80000
+    ],
+    "effective_tax_rate": 0.2,
+    "monthly_living_expenses": 2500,
+    "existing_monthly_debt": 200,
+    "monthly_savings_target": 500,
+    "maximum_debt_to_income": 0.15,
+    "origination_fee_pct": 2,
+    "funding_gap_basis": "Optimistic structural funding lower bound",
+    "lender_eligibility_assessed": false,
+    "loan_disbursement_timing_assessed": false,
+    "stress_probabilities_calibrated": false
+  },
+  "structural_assessments": [
+    {
+      "customer_id": "CUS-001",
+      "home_resources": 1200000.0,
+      "usd_resources": 5000.0,
+      "optimistic_exchange_rate": 32.0,
+      "aggregate_usd_upper_bound": 42500.0,
+      "base_obligations_usd": 33300.0,
+      "structural_gap_lower_bound": 0.0,
+      "structural_deficit": false,
+      "neutral_schedule_gap": 0.0,
+      "neutral_failed_transfers": 0,
+      "diagnosis": "Neutral schedule funded"
+    },
+    {
+      "customer_id": "CUS-002",
+      "home_resources": 5050000.0,
+      "usd_resources": 5000.0,
+      "optimistic_exchange_rate": 150.0,
+      "aggregate_usd_upper_bound": 38666.666666666664,
+      "base_obligations_usd": 33300.0,
+      "structural_gap_lower_bound": 0.0,
+      "structural_deficit": false,
+      "neutral_schedule_gap": 0.0,
+      "neutral_failed_transfers": 0,
+      "diagnosis": "Neutral schedule funded"
+    },
+    {
+      "customer_id": "CUS-003",
+      "home_resources": 3200000.0,
+      "usd_resources": 5000.0,
+      "optimistic_exchange_rate": 85.0,
+      "aggregate_usd_upper_bound": 42647.05882352941,
+      "base_obligations_usd": 33300.0,
+      "structural_gap_lower_bound": 0.0,
+      "structural_deficit": false,
+      "neutral_schedule_gap": 0.0,
+      "neutral_failed_transfers": 0,
+      "diagnosis": "Neutral schedule funded"
+    },
+    {
+      "customer_id": "CUS-004",
+      "home_resources": 80000000.0,
+      "usd_resources": 30000.0,
+      "optimistic_exchange_rate": 1400.0,
+      "aggregate_usd_upper_bound": 87142.85714285714,
+      "base_obligations_usd": 33300.0,
+      "structural_gap_lower_bound": 0.0,
+      "structural_deficit": false,
+      "neutral_schedule_gap": 0.0,
+      "neutral_failed_transfers": 0,
+      "diagnosis": "Neutral schedule funded"
+    },
+    {
+      "customer_id": "CUS-005",
+      "home_resources": 900000.0,
+      "usd_resources": 15000.0,
+      "optimistic_exchange_rate": 32.0,
+      "aggregate_usd_upper_bound": 43125.0,
+      "base_obligations_usd": 33300.0,
+      "structural_gap_lower_bound": 0.0,
+      "structural_deficit": false,
+      "neutral_schedule_gap": 0.0,
+      "neutral_failed_transfers": 0,
+      "diagnosis": "Neutral schedule funded"
+    },
+    {
+      "customer_id": "CUS-006",
+      "home_resources": 1800000.0,
+      "usd_resources": 2000.0,
+      "optimistic_exchange_rate": 85.0,
+      "aggregate_usd_upper_bound": 23176.470588235294,
+      "base_obligations_usd": 33300.0,
+      "structural_gap_lower_bound": 10123.529411764706,
+      "structural_deficit": true,
+      "neutral_schedule_gap": 29200.0,
+      "neutral_failed_transfers": 1,
+      "diagnosis": "Structural funding deficit"
+    }
+  ],
+  "selections": [
+    {
+      "customer_id": "CUS-001",
+      "annual_income": 30000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-001",
+      "annual_income": 45000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-001",
+      "annual_income": 60000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 62.5
+    },
+    {
+      "customer_id": "CUS-001",
+      "annual_income": 80000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 87.5
+    },
+    {
+      "customer_id": "CUS-002",
+      "annual_income": 30000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-002",
+      "annual_income": 45000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-002",
+      "annual_income": 60000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 62.5
+    },
+    {
+      "customer_id": "CUS-002",
+      "annual_income": 80000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 87.5
+    },
+    {
+      "customer_id": "CUS-003",
+      "annual_income": 30000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-003",
+      "annual_income": 45000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-003",
+      "annual_income": 60000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 62.5
+    },
+    {
+      "customer_id": "CUS-003",
+      "annual_income": 80000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 87.5
+    },
+    {
+      "customer_id": "CUS-004",
+      "annual_income": 30000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-004",
+      "annual_income": 45000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-004",
+      "annual_income": 60000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 62.5
+    },
+    {
+      "customer_id": "CUS-004",
+      "annual_income": 80000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 87.5
+    },
+    {
+      "customer_id": "CUS-005",
+      "annual_income": 30000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-005",
+      "annual_income": 45000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-005",
+      "annual_income": 60000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 62.5
+    },
+    {
+      "customer_id": "CUS-005",
+      "annual_income": 80000,
+      "feasible_alternative_found": true,
+      "selected_financing": "No borrowing",
+      "peak_monthly_payment": 0.0,
+      "total_financing_cost": 0.0,
+      "resilience_score": 87.5
+    },
+    {
+      "customer_id": "CUS-006",
+      "annual_income": 30000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-006",
+      "annual_income": 45000,
+      "feasible_alternative_found": false,
+      "selected_financing": null,
+      "peak_monthly_payment": null,
+      "total_financing_cost": null,
+      "resilience_score": null
+    },
+    {
+      "customer_id": "CUS-006",
+      "annual_income": 60000,
+      "feasible_alternative_found": true,
+      "selected_financing": "Accelerated repayment",
+      "peak_monthly_payment": 214.68564456277232,
+      "total_financing_cost": 1722.7954738910803,
+      "resilience_score": 50.0
+    },
+    {
+      "customer_id": "CUS-006",
+      "annual_income": 80000,
+      "feasible_alternative_found": true,
+      "selected_financing": "Accelerated repayment",
+      "peak_monthly_payment": 214.68564456277232,
+      "total_financing_cost": 1722.7954738910803,
+      "resilience_score": 87.5
+    }
+  ]
+}
