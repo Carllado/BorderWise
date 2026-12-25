@@ -235,6 +235,13 @@ def render_feature_guide():
                 "and financial strategy trade-offs."
             )
 
+    with st.container(border=True):
+        st.markdown("**05 | Macroeconomic Intelligence**")
+        st.caption(
+            "Explore economic shocks, funding resilience "
+            "and customer stress-testing research."
+        )
+
     st.caption(
         "Select a module using the sidebar navigation."
     )

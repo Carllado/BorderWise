@@ -1,5 +1,5 @@
 """
-BorderWise V8.4
+BorderWise V9.4
 Cross-border financial intelligence platform.
 """
 
@@ -25,6 +25,7 @@ from engine.cashflow import (
 
 from data.demo_profiles import taiwan_student
 from ui.risk_intelligence import render_risk_intelligence
+from ui.macro_intelligence import render_macro_intelligence
 from ui.decision_intelligence import render_decision_intelligence
 from ui.branding import (
     render_sidebar_brand,
@@ -100,6 +101,7 @@ with st.sidebar:
             "Cash Flow Planner",
             "Risk Intelligence",
             "Decision Intelligence",
+            "Macroeconomic Intelligence",
             "Methodology"
         ]
     )
@@ -814,6 +816,28 @@ elif page == "Decision Intelligence":
     )
 
 
+elif page == "Macroeconomic Intelligence":
+
+    simulation_events = [
+        replace(
+            event,
+            exchange_rate=exchange_rate,
+            markup_pct=markup,
+            fixed_fee=fixed_fee
+        )
+        if event.kind == "transfer"
+        else event
+        for event in taiwan_student()["events"]
+    ]
+
+    render_macro_intelligence(
+        initial_home,
+        initial_usd,
+        simulation_events,
+        currency
+    )
+
+
 elif page == "Methodology":
 
     st.title("Methodology and transparency")
@@ -922,12 +946,35 @@ Synthetic experiments validate model behavior,
 not real-world customer outcomes or market demand.
     """)
 
+    st.subheader("Macroeconomic intelligence")
+
+    st.markdown("""
+**M14 | Economic scenario modeling**
+
+Applies hypothetical exchange-rate, expense,
+future funding and transfer-delay shocks.
+
+**M15 | Paired macroeconomic stress testing**
+
+Compares economic environments using common
+random draws, expected funding gaps and tail risk.
+
+**M16 | Customer macroeconomic validation**
+
+Evaluates six synthetic customers across nine
+economic environments, reporting 540,000
+simulated trajectories at seed 42.
+
+These experiments are not calibrated economic
+forecasts or evidence of real customer outcomes.
+    """)
+
     st.subheader("Engineering validation")
 
     st.write(
-        "The V8.3 financial intelligence checkpoint "
-        "passed 207 automated tests during local "
-        "development. V8.4 extends its dashboard."
+        "The V9.3 macroeconomic intelligence checkpoint "
+        "passed 295 automated tests during local "
+        "development. V9.4 extends its dashboard."
     )
 
     st.subheader("Model limitations")
@@ -957,6 +1004,6 @@ not real-world customer outcomes or market demand.
 st.divider()
 
 st.caption(
-    "BorderWise V8.4 | Global FinTech Challenge 2026 "
+    "BorderWise V9.4 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )
