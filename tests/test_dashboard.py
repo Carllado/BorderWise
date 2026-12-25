@@ -20,6 +20,7 @@ def test_dashboard_loads():
 
 def test_overview_metrics():
     app = launch_app()
+    app.sidebar.radio[0].set_value("Overview").run()
 
     assert not app.exception
 
@@ -77,6 +78,7 @@ def test_methodology_page():
 
 def test_currency_stress():
     app = launch_app()
+    app.sidebar.radio[0].set_value("Overview").run()
 
     for slider in app.sidebar.slider:
         if slider.label == "Exchange-rate shock (%)":

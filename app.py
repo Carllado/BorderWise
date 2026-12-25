@@ -1,5 +1,5 @@
 """
-BorderWise V12.4
+BorderWise V13.4
 Cross-border financial intelligence platform.
 """
 
@@ -29,6 +29,7 @@ from ui.macro_intelligence import render_macro_intelligence
 from ui.education_intelligence import render_education_intelligence
 from ui.capital_intelligence import render_capital_intelligence
 from ui.financing_intelligence import render_financing_intelligence
+from ui.customer_experience import render_customer_experience
 from ui.decision_intelligence import render_decision_intelligence
 from ui.branding import (
     render_sidebar_brand,
@@ -99,6 +100,7 @@ with st.sidebar:
     page = st.radio(
         "Navigation",
         [
+            "My Financial Plan",
             "Overview",
             "Currency Risk Lab",
             "Cash Flow Planner",
@@ -113,7 +115,9 @@ with st.sidebar:
     )
 
     st.divider()
-    st.subheader("Financial profile")
+    st.subheader("Laboratory financial profile")
+    st.caption("These inputs apply to standalone laboratories, "
+               "not My Financial Plan.")
 
     profiles = {
         "Taiwan (TWD)": ("TWD", 32.0, 1200000.0),
@@ -344,7 +348,12 @@ def risk_summary():
 # PAGE 1: OVERVIEW
 # --------------------------------------------------
 
-if page == "Overview":
+if page == "My Financial Plan":
+
+    render_customer_experience()
+
+
+elif page == "Overview":
 
     st.title("Financial overview")
 
@@ -354,6 +363,12 @@ if page == "Overview":
     )
 
     render_hero()
+
+    st.info(
+        "Start with My Financial Plan in the sidebar "
+        "to create a personalized education funding "
+        "assessment and downloadable report."
+    )
 
     render_demo_case()
 
@@ -1089,12 +1104,43 @@ These experiments do not establish loan eligibility,
 actual repayment probabilities or lender approval.
     """)
 
+    st.subheader("Personalized financial intelligence")
+
+    st.markdown("""
+**M26 | Unified customer financial profile**
+
+Connects household resources, transfer assumptions,
+planning dates, financial obligations and reserve
+constraints through one validated financial profile.
+
+**M27 | Personalized financial assessment**
+
+Combines structural funding analysis, scheduled
+liquidity, probabilistic risk, risk attribution
+and constrained capital strategy evaluation.
+
+**M28 | Portable financial intelligence reports**
+
+Exports personalized financial assessments in
+HTML, JSON and CSV formats.
+
+**M29 | Unified customer experience**
+
+Provides editable financial assumptions and payment
+schedules, assessment execution, report generation
+and stale-result invalidation.
+
+Customer information is held in the active session.
+No bank credentials or account registration are required.
+    """)
+
     st.subheader("Engineering validation")
 
     st.write(
-        "The V12.3 financing checkpoint passed "
-        "660 automated tests during local development. "
-        "V12.4 integrates its interactive dashboard."
+        "The V13.3 reporting checkpoint passed "
+        "767 automated tests during local development. "
+        "The V13.4 customer dashboard independently "
+        "passed 16 additional tests."
     )
 
     st.subheader("Model limitations")
@@ -1124,6 +1170,6 @@ actual repayment probabilities or lender approval.
 st.divider()
 
 st.caption(
-    "BorderWise V12.4 | Global FinTech Challenge 2026 "
+    "BorderWise V13.4 | Global FinTech Challenge 2026 "
     "| Educational financial risk prototype"
 )

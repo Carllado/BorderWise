@@ -54,7 +54,7 @@ def test_navigation(education_app):
 
     assert len(
         education_app.sidebar.radio[0].options
-    ) == 10
+    ) == 11
 
 
 def test_title(education_app):

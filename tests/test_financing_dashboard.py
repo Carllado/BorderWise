@@ -1,4 +1,4 @@
-"""BorderWise V12.4 dashboard smoke tests."""
+"""BorderWise V13.4 dashboard smoke tests."""
 
 from pathlib import Path
 
@@ -187,7 +187,7 @@ def test_main_navigation():
 
     assert not app.exception
 
-    assert len(app.sidebar.radio[0].options) == 10
+    assert len(app.sidebar.radio[0].options) == 11
 
     assert "Education Financing Intelligence" in (
         app.sidebar.radio[0].options
@@ -262,6 +262,6 @@ def test_financing_methodology():
     assert "M25 | Customer financing laboratory" in content
 
     assert any(
-        "BorderWise V12.4" in item.value
+        "BorderWise V13.4" in item.value
         for item in app.caption
     )

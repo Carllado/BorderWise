@@ -203,6 +203,14 @@ def render_demo_case():
 def render_feature_guide():
     st.subheader("Explore BorderWise")
 
+    with st.container(border=True):
+        st.markdown("**Start here | My Financial Plan**")
+        st.caption(
+            "Create a personalized financial profile, "
+            "edit payment schedules, evaluate funding risks "
+            "and download your financial intelligence report."
+        )
+
     left, right = st.columns(2)
 
     with left:
