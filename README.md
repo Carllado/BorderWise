@@ -1,166 +1,146 @@
-<div align="center">
-
-<img src="assets/branding/borderwise.svg" width="90" alt="BorderWise logo">
-
 # BorderWise
 
 ### Financial clarity across borders.
 
-Cross-border financial intelligence for
-international students and their families.
+![Version](https://img.shields.io/badge/version-13.4-blue)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Tests](https://img.shields.io/badge/tests-790%20passing-brightgreen)
+![Framework](https://img.shields.io/badge/framework-Streamlit-red)
 
-![Version](https://img.shields.io/badge/version-6.0.0-2563EB)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB)
-![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
-![Tests](https://img.shields.io/badge/tests-123%20passing-16A34A)
+**Cross-border financial intelligence for international education.**
 
-Global FinTech Challenge 2026
+Developed for the Global FinTech Challenge 2026.
 
-</div>
-
----
+<p align="center">
+  <img src="assets/branding/borderwise.svg" alt="BorderWise" width="300">
+</p>
 
 ## Overview
 
-BorderWise is a financial risk analysis and decision
-support platform designed for international students
-and families managing education expenses across
-multiple currencies.
+BorderWise helps international students and their families understand education affordability, anticipate financial shortfalls and evaluate funding strategies across currencies.
 
-It combines foreign exchange analysis, dual-currency
-cash flow modeling, Monte Carlo simulation and
-financial strategy comparison to help users identify
-potential funding gaps before important payment
-deadlines.
-
-Rather than attempting to predict future exchange
-rates, BorderWise evaluates financial resilience
-under uncertain conditions.
+The platform combines financial planning, currency uncertainty, household reserve protection, education investment analysis and financing evaluation.
 
 ## The Problem
 
-International students face financial challenges
-that conventional budgeting tools do not fully address:
+International education creates financial challenges beyond tuition:
 
-- Exchange-rate fluctuations.
-- International transfer fees and currency markups.
-- Differences between available savings and accessible
-  local-currency liquidity.
-- Tuition and housing payment deadlines.
-- Unexpected emergency expenses.
-- Delays in international money transfers.
+- Exchange-rate fluctuations
+- International transfer fees
+- Tuition and housing payment deadlines
+- Unexpected emergency expenses
+- Household liquidity constraints
+- Education financing obligations
+- Long-term education investment decisions
 
-A family may have sufficient total savings while
-a student still experiences a temporary funding gap.
+A household may have sufficient aggregate savings but still experience a payment shortfall because funds are unavailable in the right currency at the right time.
 
-BorderWise was developed to explore this distinction.
+## Product Experience
 
-## Core Features
+### My Financial Plan
 
-| Module | Function |
+1. Create a household financial profile.
+2. Customize tuition, expenses, income and transfer schedules.
+3. Run a personalized financial assessment.
+4. Download a Financial Intelligence Report.
+
+Reports are available in HTML, JSON and CSV formats.
+
+## Financial Intelligence Framework
+
+### PLAN
+
+- Education affordability
+- Dual-currency cash flow planning
+- Education investment analysis
+- Loan amortization and repayment affordability
+- Net present value and investment sensitivity
+
+### PROTECT
+
+- Foreign exchange risk
+- Monte Carlo financial risk simulation
+- Funding-gap Value at Risk and Conditional Value at Risk
+- Risk factor attribution
+- Macroeconomic stress testing
+
+### OPTIMIZE
+
+- Transfer timing evaluation
+- Capital allocation
+- Household reserve protection
+- Constrained strategy optimization
+- Pareto-efficient financial alternatives
+
+## Application Modules
+
+| Module | Purpose |
 |---|---|
-| Financial Overview | Summarizes financial exposure and projected liquidity |
-| Currency Risk Lab | Evaluates exchange rates, transfer costs and funding thresholds |
-| Cash Flow Planner | Models chronological dual-currency financial events |
-| Risk Intelligence | Simulates uncertain financial outcomes |
-| Decision Intelligence | Compares financial interventions and trade-offs |
-| Methodology | Documents assumptions and analytical limitations |
+| My Financial Plan | Personalized customer assessment |
+| Overview | Financial position and summary |
+| Currency Risk Lab | Exchange-rate and transfer-cost analysis |
+| Cash Flow Planner | Scheduled financial obligations |
+| Risk Intelligence | Probabilistic risk and attribution |
+| Decision Intelligence | Funding strategy comparison |
+| Macroeconomic Intelligence | Economic stress scenarios |
+| Education Investment Intelligence | Education pathway economics |
+| Capital Optimization Intelligence | Constrained capital strategies |
+| Education Financing Intelligence | Loan and repayment analysis |
+| Methodology | Model assumptions and limitations |
 
-## Reference Demonstration
+## Synthetic Customer Demonstrations
 
-An illustrative Taiwan-to-United States student
-funding scenario was evaluated using 10,000
-Monte Carlo simulations per strategy.
+BorderWise includes six synthetic household profiles representing different financial conditions.
 
-Random seed: 42.
+| Financial metric | Deadline-sensitive | Resilient | Underfunded |
+|---|---:|---:|---:|
+| Aggregate resources | $42,500 | $87,142.86 | $23,176.47 |
+| Base obligations | $33,300 | $33,300 | $33,300 |
+| Structural funding gap | $0 | $0 | $10,123.53 |
+| Scheduled funding gap | $700 | $0 | $31,700 |
+| Modeled financial risk | 66.50% | 0.00% | 100.00% |
 
-| Financial strategy | Combined modeled risk |
-|---|---:|
-| Baseline funding plan | 69.36% |
-| Transfer seven days earlier | 16.70% |
-| Additional USD 2,500 reserve | 63.98% |
-| Additional USD 5,000 reserve | 63.55% |
-| Earlier transfer and USD 2,500 reserve | 1.46% |
+Results use illustrative assumptions, 1,000 simulations and random seed 42.
 
-The combined intervention reduced modeled risk
-by 67.90 percentage points.
+These are synthetic experiments, not empirical forecasts or actual customer data. A simulated probability of zero does not guarantee zero real-world risk.
 
-The P95 modeled liquidity gap decreased from
-USD 23,500 to USD 0.
+## Engineering Validation
 
-These results are specific to the illustrative
-profile and simulation assumptions. They are not
-empirically calibrated forecasts, guarantees or
-evidence of real-world financial performance.
+The V13.4 checkpoint completed:
 
-## Financial Modeling
+- 790 passing automated tests
+- 23 customer experience and integration tests, included in the total
+- 14 developer-reported browser acceptance checks
+- Six synthetic household profiles
+- Nine standard macroeconomic scenarios
+- 18 generated personalized report artifacts
 
-### Foreign Exchange Risk
+Validation covers financial calculations, accounting consistency, simulation reproducibility, input validation, strategy constraints, reporting and application integration.
 
-The FX engine evaluates:
-
-- Currency conversion.
-- Effective exchange rates.
-- Transfer markups and fixed fees.
-- Break-even exchange rates.
-- Funding coverage.
-- Exchange-rate sensitivity.
-
-### Dual-Currency Cash Flow
-
-The cash flow engine tracks home-currency savings
-and accessible USD liquidity separately.
-
-Financial events are processed chronologically,
-including income, expenses and currency transfers.
-
-The engine identifies:
-
-- First funding gap.
-- Maximum liquidity shortfall.
-- Failed transfers.
-- Remaining home-currency funding.
-- Additional starting USD liquidity.
-
-### Monte Carlo Simulation
-
-The probabilistic engine evaluates uncertainty in:
-
-- Exchange-rate shocks.
-- Emergency expense occurrence and magnitude.
-- International transfer delays.
-
-Outputs include shortage probabilities, transfer
-failure probabilities and funding-gap percentiles.
-
-### Financial Decision Intelligence
-
-The strategy engine compares alternative transfer
-schedules and additional accessible USD reserves.
-
-Common random draws are used across strategies
-to support consistent comparisons.
-
-Pareto analysis evaluates trade-offs between:
-
-- Combined modeled financial risk.
-- Additional USD capital.
-- Transfer advancement days.
+Synthetic experiments demonstrate model behavior, not customer adoption or market demand.
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    A[Financial Profile] --> B[FX Risk Engine]
-    A --> C[Cash Flow Engine]
-    B --> C
-    C --> D[Monte Carlo Engine]
-    D --> E[Decision Intelligence]
-    B --> F[Streamlit Dashboard]
-    C --> F
-    D --> F
-    E --> F
-```
+    Household Financial Profile
+                |
+         Payment Schedule
+                |
+      Personalized Assessment
+                |
+      +---------+---------+
+      |         |         |
+    Cash Flow  Risk    Capital
+    Engine     Engine  Optimization
+      |         |         |
+      +---------+---------+
+                |
+       Financial Diagnosis
+                |
+       Household Action Plan
+                |
+       HTML / JSON / CSV Reports
+
+Advanced analytical laboratories remain available with independent assumptions.
 
 ## Technology Stack
 
@@ -172,126 +152,106 @@ flowchart TD
 - pytest
 - Git
 
-## Supported Currency Profiles
+The current MVP does not require paid financial APIs, bank integrations or a persistent customer database.
 
-- Taiwan Dollar - TWD
-- Japanese Yen - JPY
-- Indian Rupee - INR
-- South Korean Won - KRW
+## Supported Currencies
 
-The destination currency is USD.
+| Currency | Description |
+|---|---|
+| TWD | New Taiwan Dollar |
+| JPY | Japanese Yen |
+| INR | Indian Rupee |
+| KRW | South Korean Won |
+| USD | United States Dollar |
 
-Default exchange rates and financial profiles
-are illustrative rather than live market data.
+Exchange rates are illustrative or user-defined, not live market quotations.
 
 ## Local Installation
 
-Clone this repository and enter its directory.
+Python 3.12 is the validated local development environment.
 
-Create a Python virtual environment:
+From the project directory:
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-Launch BorderWise:
-
-```bash
-python -m streamlit run app.py
-```
-
-Open the local URL displayed in Terminal.
+    python3.12 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py
 
 ## Testing
 
-Run the automated regression suite:
+    python -m pip install -r requirements-dev.txt
+    python -m pytest tests/ -q
 
-```bash
-python -m pytest tests/ -v
-```
+Expected V13.4 regression result:
 
-Version 6.0.0 passed 123 automated tests covering
-financial calculations, input validation,
-cash flow modeling, simulation reproducibility,
-strategy comparisons and dashboard behavior.
+    790 passed
 
 ## Repository Structure
 
-```text
-BorderWise/
-├── app.py
-├── engine/
-│   ├── fx.py
-│   ├── cashflow.py
-│   ├── monte_carlo.py
-│   └── decision.py
-├── data/
-│   └── demo_profiles.py
-├── ui/
-│   ├── branding.py
-│   ├── risk_intelligence.py
-│   └── decision_intelligence.py
-├── tests/
-├── assets/
-├── docs/
-├── .streamlit/
-└── requirements.txt
-```
+    BorderWise/
+    |-- app.py
+    |-- engine/
+    |-- ui/
+    |-- data/
+    |-- tests/
+    |-- docs/
+    |   +-- validation/
+    |-- assets/
+    |   +-- branding/
+    |-- .streamlit/
+    |-- requirements.txt
+    +-- README.md
 
 ## Development Milestones
 
 | Version | Milestone |
 |---|---|
-| V1.0 | Foreign exchange risk engine |
-| V2.0 | Dual-currency cash flow engine |
-| V3.0 | Interactive financial dashboard |
-| V4.0 | Monte Carlo risk intelligence |
-| V5.0 | Financial decision intelligence |
-| V6.0 | Product branding and presentation |
+| V1 | Foreign exchange engine |
+| V2 | Dual-currency cash flow |
+| V3 | Interactive dashboard |
+| V4 | Monte Carlo simulation |
+| V5 | Decision intelligence |
+| V6 | Product branding |
+| V7 | Documentation |
+| V8 | Advanced risk intelligence |
+| V9 | Macroeconomic intelligence |
+| V10 | Education investment |
+| V11 | Capital optimization |
+| V12 | Education financing |
+| V13 | Unified customer experience and reports |
+| V14 | Competition release preparation |
 
-## Limitations
+## Privacy and Limitations
 
-BorderWise is an educational financial technology
-prototype.
+BorderWise is an educational financial decision-support prototype.
 
-- Exchange-rate assumptions are not calibrated forecasts.
-- Emergency expense and transfer-delay distributions
-  are illustrative.
-- The model simplifies banking and transfer processes.
-- Additional USD reserves are assumed to be accessible.
-- Earlier transfers may have practical costs or constraints.
-- No real bank accounts or payment systems are connected.
-- Simulation results do not guarantee future outcomes.
+- Financial inputs are held in the active application session.
+- No bank credentials are required.
+- No persistent customer database is implemented.
+- Users should enter fictional or anonymized information.
+- Downloaded reports contain the financial inputs provided.
+- Simulation probabilities depend on modeled assumptions.
+- Financial outcomes are not guaranteed.
+- Optimization evaluates a finite set of candidate strategies.
+- Advanced laboratories retain independent assumptions.
+- Loan eligibility and real-world borrowing terms are not verified.
+- No financial transactions are executed.
 
-BorderWise does not execute financial transactions
-or provide personalized investment advice.
+BorderWise is not a substitute for professional financial, investment, lending or tax advice.
 
 ## Founder and Developer
 
 **Carl Chu**
 
-Electrical Engineering undergraduate
-University of California, San Diego
+Electrical Engineering undergraduate at the University of California San Diego.
 
-BorderWise was inspired by firsthand experience
-with international education expenses, currency
-conversion and cross-border financial planning.
+BorderWise originated from personal experience with international education expenses, exchange-rate uncertainty and cross-border financial planning.
 
 - GitHub: https://github.com/Carllado
 - LinkedIn: https://www.linkedin.com/in/carl-chu2026/
 
 ## Project Vision
 
-Make cross-border financial uncertainty more
-understandable, measurable and manageable.
+To make cross-border education finance more transparent, understandable and resilient for international families.
 
-**Understand your exposure.
-Anticipate funding gaps.
-Evaluate your options.**
+**Plan. Protect. Optimize.**
