@@ -15,6 +15,13 @@ Developed for the Global FinTech Challenge 2026.
   <img src="assets/branding/borderwise.svg" alt="BorderWise" width="300">
 </p>
 
+## Live Application
+
+[Launch BorderWise](https://borderwise.streamlit.app)
+
+The competition MVP is hosted on Streamlit Community Cloud.
+Use fictional or anonymized financial information.
+
 ## Overview
 
 BorderWise helps international students and their families understand education affordability, anticipate financial shortfalls and evaluate funding strategies across currencies.
