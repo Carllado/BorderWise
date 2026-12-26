@@ -12,7 +12,7 @@
 Developed for the Global FinTech Challenge 2026.
 
 <p align="center">
-  <img src="assets/branding/borderwise.svg" alt="BorderWise" width="300">
+  <img src="./assets/branding/borderwise.png" alt="BorderWise" width="120">
 </p>
 
 ## Live Application
