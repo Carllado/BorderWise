@@ -15,9 +15,10 @@ Developed for the Global FinTech Challenge 2026.
   <img src="./assets/branding/borderwise.png" alt="BorderWise" width="120">
 </p>
 
-## Live Application
+## Live Application & Demonstration
 
-[Launch BorderWise](https://borderwise.streamlit.app)
+- [Launch BorderWise](https://borderwise.streamlit.app)
+- [Watch the Demonstration Video](https://youtu.be/1LETrdcu0l8)
 
 The competition MVP is hosted on Streamlit Community Cloud.
 Use fictional or anonymized financial information.
@@ -27,6 +28,14 @@ Use fictional or anonymized financial information.
 BorderWise helps international students and their families understand education affordability, anticipate financial shortfalls and evaluate funding strategies across currencies.
 
 The platform combines financial planning, currency uncertainty, household reserve protection, education investment analysis and financing evaluation.
+
+## Inspiration
+
+During my time at Shoreline Community College, I had the opportunity to interact with students from diverse countries, cultures, and financial backgrounds.
+
+These experiences inspired me to explore the financial challenges associated with cross-border education, particularly exchange-rate fluctuations, transfer delays, tuition deadlines, and unexpected expenses.
+
+BorderWise was developed to help students and families better understand these uncertainties, anticipate financial risks, and make more informed education funding decisions.
 
 ## The Problem
 
@@ -81,31 +90,31 @@ Reports are available in HTML, JSON and CSV formats.
 
 ## Application Modules
 
-| Module | Purpose |
-|---|---|
-| My Financial Plan | Personalized customer assessment |
-| Overview | Financial position and summary |
-| Currency Risk Lab | Exchange-rate and transfer-cost analysis |
-| Cash Flow Planner | Scheduled financial obligations |
-| Risk Intelligence | Probabilistic risk and attribution |
-| Decision Intelligence | Funding strategy comparison |
-| Macroeconomic Intelligence | Economic stress scenarios |
-| Education Investment Intelligence | Education pathway economics |
-| Capital Optimization Intelligence | Constrained capital strategies |
-| Education Financing Intelligence | Loan and repayment analysis |
-| Methodology | Model assumptions and limitations |
+| Module                            | Purpose                                  |
+| --------------------------------- | ---------------------------------------- |
+| My Financial Plan                 | Personalized customer assessment         |
+| Overview                          | Financial position and summary           |
+| Currency Risk Lab                 | Exchange-rate and transfer-cost analysis |
+| Cash Flow Planner                 | Scheduled financial obligations          |
+| Risk Intelligence                 | Probabilistic risk and attribution       |
+| Decision Intelligence             | Funding strategy comparison              |
+| Macroeconomic Intelligence        | Economic stress scenarios                |
+| Education Investment Intelligence | Education pathway economics              |
+| Capital Optimization Intelligence | Constrained capital strategies           |
+| Education Financing Intelligence  | Loan and repayment analysis              |
+| Methodology                       | Model assumptions and limitations        |
 
 ## Synthetic Customer Demonstrations
 
 BorderWise includes six synthetic household profiles representing different financial conditions.
 
-| Financial metric | Deadline-sensitive | Resilient | Underfunded |
-|---|---:|---:|---:|
-| Aggregate resources | $42,500 | $87,142.86 | $23,176.47 |
-| Base obligations | $33,300 | $33,300 | $33,300 |
-| Structural funding gap | $0 | $0 | $10,123.53 |
-| Scheduled funding gap | $700 | $0 | $31,700 |
-| Modeled financial risk | 66.50% | 0.00% | 100.00% |
+| Financial metric       | Deadline-sensitive |  Resilient | Underfunded |
+| ---------------------- | -----------------: | ---------: | ----------: |
+| Aggregate resources    |            $42,500 | $87,142.86 |  $23,176.47 |
+| Base obligations       |            $33,300 |    $33,300 |     $33,300 |
+| Structural funding gap |                 $0 |         $0 |  $10,123.53 |
+| Scheduled funding gap  |               $700 |         $0 |     $31,700 |
+| Modeled financial risk |             66.50% |      0.00% |     100.00% |
 
 Results use illustrative assumptions, 1,000 simulations and random seed 42.
 
@@ -163,13 +172,13 @@ The current MVP does not require paid financial APIs, bank integrations or a per
 
 ## Supported Currencies
 
-| Currency | Description |
-|---|---|
-| TWD | New Taiwan Dollar |
-| JPY | Japanese Yen |
-| INR | Indian Rupee |
-| KRW | South Korean Won |
-| USD | United States Dollar |
+| Currency | Description          |
+| -------- | -------------------- |
+| TWD      | New Taiwan Dollar    |
+| JPY      | Japanese Yen         |
+| INR      | Indian Rupee         |
+| KRW      | South Korean Won     |
+| USD      | United States Dollar |
 
 Exchange rates are illustrative or user-defined, not live market quotations.
 
@@ -211,22 +220,22 @@ Expected V13.4 regression result:
 
 ## Development Milestones
 
-| Version | Milestone |
-|---|---|
-| V1 | Foreign exchange engine |
-| V2 | Dual-currency cash flow |
-| V3 | Interactive dashboard |
-| V4 | Monte Carlo simulation |
-| V5 | Decision intelligence |
-| V6 | Product branding |
-| V7 | Documentation |
-| V8 | Advanced risk intelligence |
-| V9 | Macroeconomic intelligence |
-| V10 | Education investment |
-| V11 | Capital optimization |
-| V12 | Education financing |
-| V13 | Unified customer experience and reports |
-| V14 | Competition release preparation |
+| Version | Milestone                               |
+| ------- | --------------------------------------- |
+| V1      | Foreign exchange engine                 |
+| V2      | Dual-currency cash flow                 |
+| V3      | Interactive dashboard                   |
+| V4      | Monte Carlo simulation                  |
+| V5      | Decision intelligence                   |
+| V6      | Product branding                        |
+| V7      | Documentation                           |
+| V8      | Advanced risk intelligence              |
+| V9      | Macroeconomic intelligence              |
+| V10     | Education investment                    |
+| V11     | Capital optimization                    |
+| V12     | Education financing                     |
+| V13     | Unified customer experience and reports |
+| V14     | Competition release preparation         |
 
 ## Privacy and Limitations
 
@@ -250,12 +259,11 @@ BorderWise is not a substitute for professional financial, investment, lending o
 
 **Carl Chu**
 
-Electrical Engineering undergraduate at the University of California San Diego.
+Electrical Engineering | University of California, San Diego
 
-BorderWise originated from personal experience with international education expenses, exchange-rate uncertainty and cross-border financial planning.
+Interests: Engineering, quantitative finance, financial technology, risk modeling, and product development.
 
-- GitHub: https://github.com/Carllado
-- LinkedIn: https://www.linkedin.com/in/carl-chu2026/
+[LinkedIn](https://www.linkedin.com/in/carl-chu2026/) | [GitHub](https://github.com/Carllado)
 
 ## Project Vision
 
