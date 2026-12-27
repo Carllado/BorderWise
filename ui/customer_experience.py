@@ -310,6 +310,27 @@ def render_customer_experience():
 
     st.title("My Financial Plan")
 
+    st.markdown(
+        """
+        ### Your financial plan in three steps
+
+        **1. Tell us about your household.** Choose a synthetic
+        household example or enter anonymized financial information.
+
+        **2. Understand your funding readiness.** Review your
+        education costs, available resources, payment timing,
+        and potential financial risks.
+
+        **3. Explore your alternatives.** Compare funding
+        strategies and review the resulting financial assessment.
+
+        For historical exchange rates, inflation, and economic
+        conditions, explore **Market Intelligence** in the
+        sidebar. Market observations do not automatically
+        change your financial plan.
+        """
+    )
+
     st.write(
         "Understand your education funding, anticipate "
         "payment shortages and evaluate financial options."
