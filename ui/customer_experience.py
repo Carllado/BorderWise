@@ -95,6 +95,10 @@ def render_assessment(profile, assessment):
     risk = assessment["risk"]
     capital = assessment["capital"]
 
+    from ui.financial_readiness import render_financial_readiness
+
+    render_financial_readiness(assessment)
+
     st.subheader("Your financial position")
 
     a, b, c, d = st.columns(4)
