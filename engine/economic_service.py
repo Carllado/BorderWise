@@ -91,7 +91,7 @@ class EconomicDataService:
             raise ValueError("Timezone-aware clock required.")
 
         # Validate and canonicalize the request.
-        sid, start, end = self.cache._identity(
+        sid, start, end = self.cache.validate_request(
             series_id, start_date, end_date
         )
 

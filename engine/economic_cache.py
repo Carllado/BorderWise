@@ -86,7 +86,7 @@ class EconomicCache:
     def __init__(self, directory=DEFAULT_CACHE_DIR):
         self.directory = Path(directory)
 
-    def _identity(self, series_id, start_date, end_date):
+    def validate_request(self, series_id, start_date, end_date):
         indicator = get_indicator(series_id)
 
         def parse(value):
@@ -110,7 +110,7 @@ class EconomicCache:
         return indicator.series_id, start, end
 
     def path_for(self, series_id, start_date, end_date):
-        sid, start, end = self._identity(
+        sid, start, end = self.validate_request(
             series_id, start_date, end_date
         )
 
@@ -148,7 +148,7 @@ class EconomicCache:
         records,
         fetched_at=None,
     ):
-        sid, start, end = self._identity(
+        sid, start, end = self.validate_request(
             series_id, start_date, end_date
         )
 
@@ -222,7 +222,7 @@ class EconomicCache:
         )
 
     def load(self, series_id, start_date, end_date):
-        sid, start, end = self._identity(
+        sid, start, end = self.validate_request(
             series_id, start_date, end_date
         )
 
