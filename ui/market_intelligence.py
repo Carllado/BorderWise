@@ -3,6 +3,8 @@
 from datetime import date
 
 import streamlit as st
+from ui.market_macroeconomics import render_market_macroeconomics
+from ui.market_data_quality import render_market_data_quality
 
 from engine.market_intelligence import MarketIntelligence
 from ui.currency_intelligence import render_currency_intelligence
@@ -255,66 +257,10 @@ def render_market_intelligence():
         render_funding_exposure(snapshot)
 
     with economy:
-        st.subheader("US Macroeconomic Conditions")
-
-        for item in snapshot.indicators:
-            if item.currency is not None:
-                continue
-
-            if item.available:
-                st.metric(
-                    item.name,
-                    f"{item.latest_value:,.3f}",
-                )
-
-                st.caption(
-                    f"Observation: {item.latest_date}"
-                )
-
-            else:
-                st.write(
-                    f"{item.name}: Unavailable"
-                )
-
-        st.caption(
-            "CPI is an index level, not an "
-            "inflation percentage. Detailed units "
-            "and macroeconomic charts will be "
-            "introduced in V15.2.5."
-        )
+        render_market_macroeconomics(snapshot)
 
     with quality:
-        st.subheader("Data provenance")
-
-        records = []
-
-        for item in snapshot.indicators:
-            records.append({
-                "Indicator": item.series_id,
-                "Available": item.available,
-                "Source": source_label(item.source),
-                "Latest observation": (
-                    str(item.latest_date)
-                    if item.available else "Unavailable"
-                ),
-                "Valid records": item.valid_records,
-                "Missing records": item.missing_records,
-            })
-
-        st.dataframe(
-            records,
-            hide_index=True,
-            width="stretch",
-        )
-
-        st.markdown("**Original data sources**")
-
-        for item in snapshot.indicators:
-            st.markdown(
-                f"- [{item.name}]"
-                f"(https://fred.stlouisfed.org/"
-                f"series/{item.series_id})"
-            )
+        render_market_data_quality(snapshot)
 
     st.divider()
 

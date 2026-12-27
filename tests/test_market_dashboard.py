@@ -196,9 +196,28 @@ def test_five_dashboard_tabs(app):
 
 
 def test_normalized_chart(app):
+    import json
+
     load(app)
 
-    assert len(app.get("plotly_chart")) == 3
+    charts = app.get("plotly_chart")
+
+    normalized = [
+        chart for chart in charts
+        if chart.key is None
+    ]
+
+    assert len(normalized) == 1
+
+    spec = json.loads(normalized[0].proto.spec)
+
+    assert len(spec["data"]) == 4
+
+    assert {
+        trace["name"] for trace in spec["data"]
+    } == {"TWD", "JPY", "INR", "KRW"}
+
+    assert not app.exception
 
 
 def test_twd_funding_cost(app):
@@ -221,8 +240,31 @@ def test_custom_funding_cost(app):
 def test_provenance_table(app):
     load(app)
 
-    assert len(app.dataframe) == 1
-    assert len(app.dataframe[0].value) == 8
+    tables = [
+        item.value for item in app.dataframe
+        if "Indicator" in item.value.columns
+        and "Completeness (%)" in item.value.columns
+    ]
+
+    assert len(tables) == 1
+
+    frame = tables[0]
+
+    assert len(frame) == 8
+
+    assert set(frame["Indicator"]) == {
+        "DEXTAUS",
+        "DEXJPUS",
+        "DEXINUS",
+        "DEXKOUS",
+        "FEDFUNDS",
+        "CPIAUCSL",
+        "UNRATE",
+        "DGS10",
+    }
+
+    assert frame["Available"].all()
+    assert not app.exception
 
 
 def test_invalid_date_range(app, service):
@@ -633,6 +675,244 @@ def test_funding_shortfall_warning(app):
     assert any(
         "Estimated funding shortfall" in item.value
         for item in app.warning
+    )
+
+    assert not app.exception
+
+
+def macro_widget(app, label):
+    return next(
+        item for item in app.number_input
+        if item.label == label
+    )
+
+
+def test_macro_indicator_options(app):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Select economic indicator"
+    )
+
+    assert len(selector.options) == 4
+    assert not app.exception
+
+
+@pytest.mark.parametrize(
+    "series_id",
+    ["FEDFUNDS", "CPIAUCSL", "UNRATE", "DGS10"],
+)
+def test_macro_indicator_selection(
+    app, service, series_id
+):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Select economic indicator"
+    )
+
+    selector.set_value(series_id).run()
+
+    assert not app.exception
+
+    assert any(
+        chart.key == "market_macro_history_chart"
+        for chart in app.get("plotly_chart")
+    )
+
+    assert service.build_snapshot.call_count == 1
+
+
+@pytest.mark.parametrize(
+    "label,expected",
+    [
+        ("Macro historical minimum", "3.88"),
+        ("Macro historical maximum", "4.33"),
+        ("Macro historical average", "4.11"),
+    ],
+)
+def test_macro_reference_statistics(
+    app, label, expected
+):
+    load(app)
+
+    assert metrics(app)[label] == expected
+
+
+def test_macro_projection_chart(app):
+    load(app)
+
+    assert any(
+        chart.key == "market_inflation_projection_chart"
+        for chart in app.get("plotly_chart")
+    )
+
+
+def test_macro_zero_inflation(app, service):
+    load(app)
+
+    macro_widget(
+        app, "Assumed annual inflation (%)"
+    ).set_value(0.0).run()
+
+    result = metrics(app)
+
+    assert result[
+        "Final-year annual expenses"
+    ] == "$33,300.00"
+
+    assert result[
+        "Cumulative projected expenses"
+    ] == "$133,200.00"
+
+    assert result[
+        "Additional cumulative expenses"
+    ] == "$0.00"
+
+    assert service.build_snapshot.call_count == 1
+
+
+def test_macro_positive_inflation(app):
+    load(app)
+
+    macro_widget(
+        app, "Assumed annual inflation (%)"
+    ).set_value(5.0).run()
+
+    expected = 33300 * 1.05 ** 4
+
+    assert metrics(app)[
+        "Final-year annual expenses"
+    ] == f"${expected:,.2f}"
+
+
+def test_macro_negative_inflation(app):
+    load(app)
+
+    macro_widget(
+        app, "Assumed annual inflation (%)"
+    ).set_value(-5.0).run()
+
+    expected = 33300 * 0.95 ** 4
+
+    assert metrics(app)[
+        "Final-year annual expenses"
+    ] == f"${expected:,.2f}"
+
+
+def test_macro_expense_change(app):
+    load(app)
+
+    macro_widget(
+        app, "Assumed annual inflation (%)"
+    ).set_value(0.0).run()
+
+    macro_widget(
+        app, "Current annual expenses (USD)"
+    ).set_value(50000.0).run()
+
+    assert metrics(app)[
+        "Final-year annual expenses"
+    ] == "$50,000.00"
+
+
+def test_macro_horizon_change(app):
+    load(app)
+
+    macro_widget(
+        app, "Assumed annual inflation (%)"
+    ).set_value(0.0).run()
+
+    macro_widget(
+        app, "Projection horizon (years)"
+    ).set_value(2).run()
+
+    assert metrics(app)[
+        "Cumulative projected expenses"
+    ] == "$66,600.00"
+
+
+def test_macro_projection_table(app):
+    load(app)
+
+    tables = [
+        item.value for item in app.dataframe
+        if "Projected expenses" in item.value.columns
+    ]
+
+    assert len(tables) == 1
+    assert len(tables[0]) == 5
+    assert list(tables[0]["Year"]) == [0, 1, 2, 3, 4]
+
+
+def test_macro_download_controls(app):
+    load(app)
+
+    labels = [
+        item.proto.label
+        for item in app.get("download_button")
+    ]
+
+    assert "Download economic observations" in labels
+    assert "Download education cost projection" in labels
+
+
+def test_quality_indicator_coverage(app):
+    load(app)
+
+    assert metrics(app)["Indicator coverage"] == "8/8"
+
+
+def test_quality_completeness_metric(app):
+    load(app)
+
+    assert "Record completeness" in metrics(app)
+
+    tables = [
+        item.value for item in app.dataframe
+        if "Completeness (%)" in item.value.columns
+    ]
+
+    frame = tables[0]
+
+    valid = frame["Valid records"].sum()
+    missing = frame["Missing records"].sum()
+
+    expected = valid / (valid + missing) * 100
+
+    assert metrics(app)[
+        "Record completeness"
+    ] == f"{expected:.2f}%"
+
+
+def test_quality_download_control(app):
+    load(app)
+
+    labels = [
+        item.proto.label
+        for item in app.get("download_button")
+    ]
+
+    assert "Download data quality report" in labels
+
+
+def test_quality_diagnostics(app):
+    load(app)
+
+    labels = [
+        item.label for item in app.expander
+    ]
+
+    assert any(
+        label.startswith("DEXTAUS |")
+        for label in labels
+    )
+
+    assert any(
+        label.startswith("CPIAUCSL |")
+        for label in labels
     )
 
     assert not app.exception
