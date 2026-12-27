@@ -117,88 +117,95 @@ with st.sidebar:
     )
 
     st.divider()
-    st.subheader("Laboratory financial profile")
-    st.caption("These inputs apply to standalone laboratories, "
-               "not My Financial Plan or Market Intelligence.")
+    with st.expander(
+        "Laboratory settings",
+        expanded=page not in (
+            "My Financial Plan",
+            "Market Intelligence",
+        ),
+    ):
+        st.subheader("Laboratory financial profile")
+        st.caption("These inputs apply to standalone laboratories, "
+                   "not My Financial Plan or Market Intelligence.")
 
-    profiles = {
-        "Taiwan (TWD)": ("TWD", 32.0, 1200000.0),
-        "Japan (JPY)": ("JPY", 150.0, 5600000.0),
-        "India (INR)": ("INR", 85.0, 3200000.0),
-        "South Korea (KRW)": ("KRW", 1400.0, 52500000.0)
-    }
+        profiles = {
+            "Taiwan (TWD)": ("TWD", 32.0, 1200000.0),
+            "Japan (JPY)": ("JPY", 150.0, 5600000.0),
+            "India (INR)": ("INR", 85.0, 3200000.0),
+            "South Korea (KRW)": ("KRW", 1400.0, 52500000.0)
+        }
 
-    profile = st.selectbox(
-        "Home currency",
-        list(profiles.keys())
-    )
+        profile = st.selectbox(
+            "Home currency",
+            list(profiles.keys())
+        )
 
-    currency, default_rate, default_funding = (
-        profiles[profile]
-    )
+        currency, default_rate, default_funding = (
+            profiles[profile]
+        )
 
-    exchange_rate = st.number_input(
-        f"Exchange rate ({currency}/USD)",
-        min_value=0.0001,
-        value=default_rate,
-        format="%.4f",
-        key=f"rate_{currency}"
-    )
+        exchange_rate = st.number_input(
+            f"Exchange rate ({currency}/USD)",
+            min_value=0.0001,
+            value=default_rate,
+            format="%.4f",
+            key=f"rate_{currency}"
+        )
 
-    initial_home = st.number_input(
-        f"Home-currency savings ({currency})",
-        min_value=0.0,
-        value=default_funding,
-        step=10000.0,
-        key=f"funding_{currency}"
-    )
+        initial_home = st.number_input(
+            f"Home-currency savings ({currency})",
+            min_value=0.0,
+            value=default_funding,
+            step=10000.0,
+            key=f"funding_{currency}"
+        )
 
-    initial_usd = st.number_input(
-        "Starting USD balance",
-        min_value=0.0,
-        value=5000.0,
-        step=500.0
-    )
+        initial_usd = st.number_input(
+            "Starting USD balance",
+            min_value=0.0,
+            value=5000.0,
+            step=500.0
+        )
 
-    markup = st.number_input(
-        "Transfer markup (%)",
-        min_value=0.0,
-        max_value=20.0,
-        value=0.5,
-        step=0.1
-    )
+        markup = st.number_input(
+            "Transfer markup (%)",
+            min_value=0.0,
+            max_value=20.0,
+            value=0.5,
+            step=0.1
+        )
 
-    fixed_fee = st.number_input(
-        f"Fixed transfer fee ({currency})",
-        min_value=0.0,
-        value=float(round(default_rate * 500 / 32)),
-        key=f"fee_{currency}"
-    )
+        fixed_fee = st.number_input(
+            f"Fixed transfer fee ({currency})",
+            min_value=0.0,
+            value=float(round(default_rate * 500 / 32)),
+            key=f"fee_{currency}"
+        )
 
-    st.divider()
-    st.subheader("Stress scenario")
+        st.divider()
+        st.subheader("Stress scenario")
 
-    shock = st.slider(
-        "Exchange-rate shock (%)",
-        -20, 30, 0
-    )
+        shock = st.slider(
+            "Exchange-rate shock (%)",
+            -20, 30, 0
+        )
 
-    emergency = st.number_input(
-        "Emergency expense (USD)",
-        min_value=0.0,
-        value=2500.0,
-        step=100.0
-    )
+        emergency = st.number_input(
+            "Emergency expense (USD)",
+            min_value=0.0,
+            value=2500.0,
+            step=100.0
+        )
 
-    delay_days = st.slider(
-        "First transfer delay (days)",
-        0, 30, 0
-    )
+        delay_days = st.slider(
+            "First transfer delay (days)",
+            0, 30, 0
+        )
 
-    st.caption(
-        "All default rates and profiles are "
-        "illustrative, not live market data."
-    )
+        st.caption(
+            "All default rates and profiles are "
+            "illustrative, not live market data."
+        )
 
 
 # --------------------------------------------------

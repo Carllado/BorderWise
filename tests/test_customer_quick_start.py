@@ -22,7 +22,10 @@ def test_customer_quick_start():
         item.value for item in app.markdown
     )
 
-    assert "Your financial plan in three steps" in content
+    assert any(
+        item.label == "Your financial plan in three steps"
+        for item in app.expander
+    )
     assert "Tell us about your household" in content
     assert "Understand your funding readiness" in content
     assert "Explore your alternatives" in content
