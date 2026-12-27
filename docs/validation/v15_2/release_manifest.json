@@ -1,0 +1,160 @@
+{
+  "release": "v15.2.6",
+  "release_date": "2026-12-26",
+  "scope": "Market Intelligence validation",
+  "branch": "feature/market-intelligence",
+  "documentation_base_commit": "6634ae25c8eb34602eefb9d00bce28c6c91b5b64",
+  "audited_commit": "919a81a583a1208b3890c0b07eaf558a3c281e3f",
+  "competition_commit": "dcbcc4579420011180a5179e48e3d2c1d6020be6",
+  "regression": {
+    "passed": 1310,
+    "failed": 0,
+    "duration_seconds": 42.73,
+    "evidence": "Developer terminal output"
+  },
+  "browser_acceptance": {
+    "experiment": "EXP-V15-015",
+    "status": "developer_reported_pass",
+    "individual_checks_recorded": false
+  },
+  "experiments": [
+    {
+      "experiment": "EXP-V15-016",
+      "name": "CSV payload validation",
+      "passed": 68,
+      "total": 68,
+      "report_sha256": "1202218490182f292c5a09aa545c28f8b11bb58f2dc6a5078f3ddd3538d73434"
+    },
+    {
+      "experiment": "EXP-V15-017",
+      "name": "Offline resilience",
+      "passed": 60,
+      "total": 60,
+      "report_sha256": "5b203793ad440326ef8df355bd6cdef40570a92222d0790b4ef0d9207293e69b"
+    },
+    {
+      "experiment": "EXP-V15-018",
+      "name": "Numerical reconciliation",
+      "passed": 56,
+      "total": 56,
+      "report_sha256": "d4a1bd83f3b3af9a4ac62a2d4085f1901c1b4fcc65abe776305caa8a7dfe8849"
+    },
+    {
+      "experiment": "EXP-V15-019",
+      "name": "Performance benchmarking",
+      "passed": 6,
+      "total": 6,
+      "report_sha256": "4c560cc34ce2d10c2e8f5ecd28e15d5d3f8dfd5f08beac9e9283e213bb869df2"
+    },
+    {
+      "experiment": "EXP-V15-020",
+      "name": "Release audit",
+      "passed": 28,
+      "total": 28,
+      "report_sha256": "b2ab68f4e0e6aff3d0cee7a7ccffd94e7d5478f3c9b0fa231625488be65c51a1"
+    }
+  ],
+  "experiment_checks_passed": 218,
+  "experiment_checks_total": 218,
+  "performance": {
+    "snapshot": {
+      "runs": 30,
+      "minimum_ms": 22.74487493559718,
+      "median_ms": 24.55124945845455,
+      "mean_ms": 25.74594037917753,
+      "p95_ms": 31.78220894187689,
+      "maximum_ms": 38.312582997605205
+    },
+    "chart_preparation": {
+      "runs": 30,
+      "minimum_ms": 7.754500024020672,
+      "median_ms": 7.946541532874107,
+      "mean_ms": 8.151629124768078,
+      "p95_ms": 8.861209033057094,
+      "maximum_ms": 11.81358308531344
+    },
+    "funding_amount_change": {
+      "runs": 6,
+      "minimum_ms": 24.1843331605196,
+      "median_ms": 25.56731249205768,
+      "mean_ms": 26.47525685218473,
+      "p95_ms": 32.66254090704024,
+      "maximum_ms": 32.66254090704024
+    },
+    "api_client_calls": 0
+  },
+  "csv_exports": [
+    {
+      "key": "market_currency_csv",
+      "filename": "BorderWise_TWD_FX_history.csv",
+      "records": 992,
+      "bytes": 16792,
+      "sha256": "1b12a2c57562b0473ba5861a2a0e2d4866a349669c097eb524b4ec9bc4724760"
+    },
+    {
+      "key": "market_volatility_csv",
+      "filename": "BorderWise_TWD_volatility.csv",
+      "records": 962,
+      "bytes": 28133,
+      "sha256": "3c2bc777fd5dead7742db67255b9db4d4828b76ed1b9ecd5c3671e0b6c4259a0"
+    },
+    {
+      "key": "funding_history_csv",
+      "filename": "BorderWise_TWD_funding_history.csv",
+      "records": 992,
+      "bytes": 60419,
+      "sha256": "6af08a100d83d23748c1e9b23598d18c4e96057a9aeedc266cd259e3a012a6a8"
+    },
+    {
+      "key": "funding_sensitivity_csv",
+      "filename": "BorderWise_TWD_funding_sensitivity.csv",
+      "records": 7,
+      "bytes": 735,
+      "sha256": "619b7238b12cda347cded94e7ae966149e24ef41fd631e85cf374a5d329c435c"
+    },
+    {
+      "key": "market_macro_history_csv",
+      "filename": "borderwise_fedfunds.csv",
+      "records": 47,
+      "bytes": 763,
+      "sha256": "dc6b84bcbd8b1ace9e35c6e99fb7b1117627844431060ea3b86900d419f59eb0"
+    },
+    {
+      "key": "market_macro_inflation_csv",
+      "filename": "borderwise_inflation_history.csv",
+      "records": 33,
+      "bytes": 992,
+      "sha256": "a20e83e96eaf819ca9e2dac9057ea5fdc4c780417954540b543f3ce0a5d40511"
+    },
+    {
+      "key": "market_inflation_projection_csv",
+      "filename": "borderwise_education_inflation.csv",
+      "records": 5,
+      "bytes": 273,
+      "sha256": "0b98ef5d7587c7d08c3ca47dcbe6e11935b352bcef5dab5643076070ca03dc83"
+    },
+    {
+      "key": "market_data_quality_csv",
+      "filename": "borderwise_market_data_quality.csv",
+      "records": 8,
+      "bytes": 1723,
+      "sha256": "3173562112f34829b0eb2daf7044e8cd24056d1631dc70c51cc5fee3998fa004"
+    }
+  ],
+  "environment": {
+    "python": "3.12.0",
+    "dependencies_consistent": true,
+    "fred_api_key_configured_during_audit": false
+  },
+  "limitations": [
+    "Browser acceptance was developer-reported.",
+    "Historical reconciliation used cached FRED records.",
+    "Funding requirements were printed but not independently asserted in EXP-V15-018.",
+    "Performance was measured locally with warm caches.",
+    "Offline failures were simulated.",
+    "The repository audit was not a comprehensive security assessment.",
+    "Exact API key comparison was not exercised because no key was configured.",
+    "Actual mobile devices and concurrent cloud users were not tested.",
+    "Competition deployment remains unchanged."
+  ]
+}

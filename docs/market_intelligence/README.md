@@ -187,3 +187,25 @@ tag v14.3.0 on the main branch.
 Subsequent development will introduce a dedicated
 Market Intelligence dashboard and explicitly
 controlled integration with financial assessments.
+
+## V15.2.6 Validation Release
+
+Market Intelligence validation was completed on December 26, 2026.
+
+- 1,310 automated regression tests passed.
+- 218 scripted release experiment checks passed.
+- Browser acceptance was developer-reported.
+- Eight CSV exports passed artifact integrity verification.
+- Ten simulated resilience scenarios passed.
+- Median warm-cache snapshot construction: 24.551 ms.
+- Median chart data preparation: 7.947 ms.
+- Zero API client calls during the warm-cache benchmark.
+- Competition deployment remains unchanged.
+
+Validation documentation:
+
+- [Experiment summary](../validation/v15_2/experiment_summary.md)
+- [Release manifest](../validation/v15_2/release_manifest.json)
+
+The results describe local development validation,
+not production availability or predictive accuracy.
