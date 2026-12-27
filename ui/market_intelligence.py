@@ -5,6 +5,7 @@ from datetime import date
 import streamlit as st
 
 from engine.market_intelligence import MarketIntelligence
+from ui.currency_intelligence import render_currency_intelligence
 from engine.market_chart_data import fx_comparison_frame
 
 import plotly.express as px
@@ -247,13 +248,7 @@ def render_market_intelligence():
             )
 
     with currency:
-        st.subheader("Currency Intelligence")
-
-        st.info(
-            "Historical exchange rates and rolling "
-            "volatility charts will be introduced "
-            "in V15.2.3."
-        )
+        render_currency_intelligence(snapshot)
 
     with funding:
         st.subheader("Education Funding Exposure")

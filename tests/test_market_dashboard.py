@@ -35,6 +35,7 @@ def make_indicator(
         latest_value=latest,
         valid_records=2,
         missing_records=0,
+        rolling_volatility_history=(),
         history=(
             (START, initial),
             (LATEST, latest),
@@ -197,7 +198,7 @@ def test_five_dashboard_tabs(app):
 def test_normalized_chart(app):
     load(app)
 
-    assert len(app.get("plotly_chart")) == 1
+    assert len(app.get("plotly_chart")) == 2
 
 
 def test_twd_funding_cost(app):
@@ -386,3 +387,121 @@ def test_integrated_dashboard_load(service):
     assert metrics(app)["Available indicators"] == "8/8"
 
     service.build_snapshot.assert_called_once()
+
+
+def test_currency_selector(app):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Select home currency"
+    )
+
+    assert selector.options == [
+        "TWD", "JPY", "INR", "KRW"
+    ]
+
+
+def test_default_currency_rate(app):
+    load(app)
+
+    assert metrics(app)[
+        "Latest reference rate"
+    ] == "33.14"
+
+
+def test_currency_switch(app, service):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Select home currency"
+    )
+
+    selector.set_value("JPY").run()
+
+    assert not app.exception
+
+    assert metrics(app)[
+        "Latest reference rate"
+    ] == "161.67"
+
+    assert service.build_snapshot.call_count == 1
+
+
+def test_currency_historical_change(app):
+    load(app)
+
+    assert metrics(app)[
+        "Historical FX change"
+    ] == "+7.91%"
+
+
+def test_currency_minimum(app):
+    load(app)
+
+    assert metrics(app)[
+        "Historical minimum"
+    ] == "30.71"
+
+
+def test_currency_maximum(app):
+    load(app)
+
+    assert metrics(app)[
+        "Historical maximum"
+    ] == "33.14"
+
+
+def test_insufficient_rolling_volatility(app):
+    load(app)
+
+    assert any(
+        "Insufficient observations" in item.value
+        for item in app.info
+    )
+
+
+def test_currency_download(app):
+    load(app)
+
+    assert len(app.get("download_button")) >= 1
+
+
+def test_currency_partial_availability(app, service):
+    snapshot = make_snapshot()
+
+    snapshot.indicators[0].available = False
+    snapshot.available_count = 7
+
+    service.build_snapshot.side_effect = None
+    service.build_snapshot.return_value = snapshot
+
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Select home currency"
+    )
+
+    assert "TWD" not in selector.options
+
+    assert not app.exception
+
+
+def test_currency_rerun_without_retrieval(app, service):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Select home currency"
+    )
+
+    selector.set_value("KRW").run()
+    app.run()
+
+    assert metrics(app)[
+        "Latest reference rate"
+    ] == "1,341.06"
+
+    assert service.build_snapshot.call_count == 1
