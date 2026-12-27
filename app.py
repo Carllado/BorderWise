@@ -31,6 +31,7 @@ from ui.capital_intelligence import render_capital_intelligence
 from ui.financing_intelligence import render_financing_intelligence
 from ui.customer_experience import render_customer_experience
 from ui.decision_intelligence import render_decision_intelligence
+from ui.market_intelligence import render_market_intelligence
 from ui.branding import (
     render_sidebar_brand,
     render_hero,
@@ -102,6 +103,7 @@ with st.sidebar:
         [
             "My Financial Plan",
             "Overview",
+            "Market Intelligence",
             "Currency Risk Lab",
             "Cash Flow Planner",
             "Risk Intelligence",
@@ -117,7 +119,7 @@ with st.sidebar:
     st.divider()
     st.subheader("Laboratory financial profile")
     st.caption("These inputs apply to standalone laboratories, "
-               "not My Financial Plan.")
+               "not My Financial Plan or Market Intelligence.")
 
     profiles = {
         "Taiwan (TWD)": ("TWD", 32.0, 1200000.0),
@@ -488,6 +490,11 @@ elif page == "Overview":
 # --------------------------------------------------
 # PAGE 2: CURRENCY RISK LAB
 # --------------------------------------------------
+
+elif page == "Market Intelligence":
+
+    render_market_intelligence()
+
 
 elif page == "Currency Risk Lab":
 

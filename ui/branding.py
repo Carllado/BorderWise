@@ -211,6 +211,14 @@ def render_feature_guide():
             "and download your financial intelligence report."
         )
 
+    with st.container(border=True):
+        st.markdown("**Market Intelligence | Historical economic data**")
+        st.caption(
+            "Explore historical exchange rates, currency volatility, "
+            "education funding exposure and US economic conditions "
+            "using FRED reference observations."
+        )
+
     left, right = st.columns(2)
 
     with left:
