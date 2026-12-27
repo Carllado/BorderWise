@@ -95,6 +95,10 @@ def render_assessment(profile, assessment):
     risk = assessment["risk"]
     capital = assessment["capital"]
 
+    from ui.financial_readiness import render_financial_readiness
+
+    render_financial_readiness(assessment)
+
     st.subheader("Your financial position")
 
     a, b, c, d = st.columns(4)
@@ -311,9 +315,69 @@ def render_customer_experience():
     st.title("My Financial Plan")
 
     st.write(
-        "Understand your education funding, anticipate "
-        "payment shortages and evaluate financial options."
+        "Understand your education funding, prepare for "
+        "uncertainty and explore your financial options."
     )
+
+    mode = st.radio(
+        "How would you like to get started?",
+        [
+            "Explore an example",
+            "Customize my financial plan",
+        ],
+        horizontal=True,
+        key=PREFIX + "onboarding_mode",
+    )
+
+    if mode == "Explore an example":
+        st.info(
+            "Choose one of six fictional households below. "
+            "Review its payment schedule, then open Financial "
+            "Assessment to evaluate its funding readiness."
+        )
+    else:
+        st.info(
+            "Choose a starting profile and replace its example "
+            "values with your own anonymized assumptions. "
+            "Review all amounts, dates and risk settings."
+        )
+
+    a, b, c = st.columns(3)
+
+    with a:
+        with st.container(border=True):
+            st.markdown("**01 | Build your plan**")
+            st.caption("Household resources and payment schedule")
+
+    with b:
+        with st.container(border=True):
+            st.markdown("**02 | Assess your risk**")
+            st.caption("Funding readiness and financial uncertainty")
+
+    with c:
+        with st.container(border=True):
+            st.markdown("**03 | Explore solutions**")
+            st.caption("Funding alternatives and personalized report")
+
+    with st.expander("Your financial plan in three steps"):
+        st.markdown(
+            """
+            **1. Tell us about your household.**
+            Choose a synthetic household example or enter
+            anonymized financial information.
+
+            **2. Understand your funding readiness.**
+            Review education costs, resources and payment timing.
+
+            **3. Explore your alternatives.**
+            Compare funding strategies and financial risks.
+
+            Explore **Market Intelligence** for historical
+            exchange rates and economic conditions.
+            Market observations do not automatically
+            change your financial plan.
+            """
+        )
 
     st.caption(
         "Use fictional or anonymized information. "

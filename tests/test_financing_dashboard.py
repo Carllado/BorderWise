@@ -187,7 +187,7 @@ def test_main_navigation():
 
     assert not app.exception
 
-    assert len(app.sidebar.radio[0].options) == 11
+    assert len(app.sidebar.radio[0].options) == 12
 
     assert "Education Financing Intelligence" in (
         app.sidebar.radio[0].options

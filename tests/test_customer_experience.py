@@ -231,11 +231,12 @@ def test_main_navigation():
     app = launch_main_app()
 
     assert not app.exception
-    assert len(app.sidebar.radio[0].options) == 11
+    assert len(app.sidebar.radio[0].options) == 12
 
     assert app.sidebar.radio[0].options == [
         "My Financial Plan",
         "Overview",
+        "Market Intelligence",
         "Currency Risk Lab",
         "Cash Flow Planner",
         "Risk Intelligence",

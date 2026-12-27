@@ -1,0 +1,271 @@
+"""BorderWise Market Intelligence dashboard."""
+
+from datetime import date
+
+import streamlit as st
+from ui.market_macroeconomics import render_market_macroeconomics
+from ui.market_data_quality import render_market_data_quality
+
+from engine.market_intelligence import MarketIntelligence
+from ui.currency_intelligence import render_currency_intelligence
+from ui.funding_exposure import render_funding_exposure
+from engine.market_chart_data import fx_comparison_frame
+
+import plotly.express as px
+
+
+DEFAULT_START = date(2023, 1, 1)
+DEFAULT_END = date(2026, 12, 26)
+
+SOURCE_LABELS = {
+    "fresh_cache": "Recently retrieved cache",
+    "stale_cache": "Older cached data",
+    "network": "Retrieved from FRED",
+}
+
+
+def source_label(source):
+    return SOURCE_LABELS.get(
+        source, str(source).replace("_", " ").title()
+    )
+
+
+def render_market_intelligence():
+    st.title("Market Intelligence")
+
+    st.write(
+        "Understand historical currency movements "
+        "and the economic forces affecting "
+        "your international education."
+    )
+
+    st.caption(
+        "Source: Federal Reserve Economic Data (FRED). "
+        "Historical reference observations are not "
+        "live executable exchange rates."
+    )
+
+    with st.form("market_intelligence_controls"):
+        left, right = st.columns(2)
+
+        start = left.date_input(
+            "Historical start",
+            value=DEFAULT_START,
+            max_value=date.today(),
+        )
+
+        end = right.date_input(
+            "Historical end",
+            value=DEFAULT_END,
+            max_value=date.today(),
+        )
+
+        amount = st.number_input(
+            "Education payment (USD)",
+            min_value=1.0,
+            max_value=10000000.0,
+            value=27000.0,
+            step=1000.0,
+        )
+
+        submitted = st.form_submit_button(
+            "Load Market Intelligence",
+            type="primary",
+        )
+
+    if submitted:
+        if start > end:
+            st.error(
+                "Start date must not exceed end date."
+            )
+            return
+
+        try:
+            with st.spinner(
+                "Preparing market intelligence..."
+            ):
+                snapshot = (
+                    MarketIntelligence().build_snapshot(
+                        start.isoformat(),
+                        end.isoformat(),
+                        usd_amount=amount,
+                    )
+                )
+
+            st.session_state[
+                "market_intelligence_snapshot"
+            ] = snapshot
+
+        except Exception:
+            st.error(
+                "Unable to prepare market intelligence. "
+                "Please check data availability and "
+                "your FRED configuration."
+            )
+            return
+
+    snapshot = st.session_state.get(
+        "market_intelligence_snapshot"
+    )
+
+    if snapshot is None:
+        st.info(
+            "Select a historical period and load "
+            "Market Intelligence to begin."
+        )
+        return
+
+    st.caption(
+        f"Loaded period: {snapshot.start_date} "
+        f"to {snapshot.end_date} | "
+        f"Education payment: "
+        f"${snapshot.usd_amount:,.2f} USD"
+    )
+
+    total = len(snapshot.indicators)
+    available = snapshot.available_count
+
+    stale = sum(
+        item.source == "stale_cache"
+        for item in snapshot.indicators
+    )
+
+    columns = st.columns(3)
+
+    columns[0].metric(
+        "Available indicators",
+        f"{available}/{total}",
+    )
+
+    columns[1].metric(
+        "FX currencies",
+        len(snapshot.fx_indicators),
+    )
+
+    columns[2].metric(
+        "Older cached indicators",
+        stale,
+    )
+
+    if available == 0:
+        st.warning(
+            "No economic observations are currently "
+            "available. Configure FRED access or load "
+            "a previously cached historical period."
+        )
+        return
+
+    if available < total:
+        st.warning(
+            "Some economic indicators are unavailable."
+        )
+
+    if stale:
+        st.warning(
+            "Some indicators use older cached data. "
+            "Review observation and retrieval dates."
+        )
+
+    st.subheader("Currency overview")
+
+    columns = st.columns(4)
+
+    for column, item in zip(
+        columns, snapshot.fx_indicators
+    ):
+        with column:
+            if item.available:
+                st.metric(
+                    f"{item.currency} per USD",
+                    f"{item.latest_value:,.2f}",
+                )
+
+                st.caption(
+                    f"Observation: {item.latest_date}"
+                )
+
+                st.caption(source_label(item.source))
+
+            else:
+                st.metric(
+                    f"{item.currency} per USD",
+                    "Unavailable",
+                )
+
+    overview, currency, funding, economy, quality = (
+        st.tabs([
+            "Overview",
+            "Currency Intelligence",
+            "Funding Exposure",
+            "Macroeconomics",
+            "Data Quality",
+        ])
+    )
+
+    with overview:
+        st.subheader("Historical currency comparison")
+
+        frame = fx_comparison_frame(snapshot)
+
+        if frame.empty:
+            st.info(
+                "Comparable currency histories "
+                "are unavailable."
+            )
+
+        else:
+            figure = px.line(
+                frame,
+                x="date",
+                y="index",
+                color="currency",
+                labels={
+                    "date": "Observation date",
+                    "index": "Exchange-rate index",
+                    "currency": "Currency",
+                },
+            )
+
+            figure.add_hline(
+                y=100,
+                line_dash="dash",
+                line_color="gray",
+            )
+
+            figure.update_layout(
+                template="plotly_white",
+                height=450,
+                legend_title_text="Currency",
+            )
+
+            st.plotly_chart(
+                figure,
+                width="stretch",
+            )
+
+            st.caption(
+                "Currencies share a common starting "
+                "observation indexed to 100. "
+                "A rising index indicates a higher "
+                "home-currency cost of one USD."
+            )
+
+    with currency:
+        render_currency_intelligence(snapshot)
+
+    with funding:
+        render_funding_exposure(snapshot)
+
+    with economy:
+        render_market_macroeconomics(snapshot)
+
+    with quality:
+        render_market_data_quality(snapshot)
+
+    st.divider()
+
+    st.caption(
+        "BorderWise provides historical financial "
+        "decision-support information. Historical "
+        "observations do not predict future outcomes."
+    )

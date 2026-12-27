@@ -1,0 +1,50 @@
+{
+  "project": "BorderWise",
+  "version": "15.1.0",
+  "release_name": "Economic Data Infrastructure",
+  "branch": "feature/market-intelligence",
+  "competition_baseline": "v14.3.0",
+  "validation": {
+    "baseline_tests": 790,
+    "new_tests": 282,
+    "passing_tests": 1072,
+    "failed_tests": 0,
+    "regression_seconds": 33.51
+  },
+  "economic_data": {
+    "provider": "FRED",
+    "supported_indicators": 8,
+    "supported_fx_currencies": 4,
+    "valid_observations": 5100,
+    "missing_observations": 218,
+    "historical_start": "2023-01-01",
+    "requested_end": "2026-12-26",
+    "latest_fx_observation": "2026-12-18"
+  },
+  "experiments": {
+    "EXP-V15-001": {
+      "passed": 8,
+      "total": 8
+    },
+    "EXP-V15-005": {
+      "passed": 48,
+      "total": 48
+    },
+    "EXP-V15-006": {
+      "passed": 8,
+      "total": 8
+    },
+    "EXP-V15-007": {
+      "available_indicators": 8,
+      "total_indicators": 8,
+      "cached_snapshot_ms": 27.145,
+      "no_api_key_snapshot_ms": 25.628
+    }
+  },
+  "limitations": {
+    "predictive_validation_completed": false,
+    "monte_carlo_calibration_completed": false,
+    "dashboard_implemented": false,
+    "point_in_time_vintage_support": false
+  }
+}
