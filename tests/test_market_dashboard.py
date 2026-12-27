@@ -198,7 +198,7 @@ def test_five_dashboard_tabs(app):
 def test_normalized_chart(app):
     load(app)
 
-    assert len(app.get("plotly_chart")) == 2
+    assert len(app.get("plotly_chart")) == 3
 
 
 def test_twd_funding_cost(app):
@@ -505,3 +505,134 @@ def test_currency_rerun_without_retrieval(app, service):
     ] == "1,341.06"
 
     assert service.build_snapshot.call_count == 1
+
+
+def funding_widget(app, label):
+    return next(
+        item for item in app.number_input
+        if item.label == label
+    )
+
+
+def test_funding_currency_selector(app):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Funding currency"
+    )
+
+    assert selector.options == [
+        "TWD", "JPY", "INR", "KRW"
+    ]
+
+
+@pytest.mark.parametrize(
+    "label,expected",
+    [
+        ("Latest total funding cost", "899,753.90 TWD"),
+        ("Initial funding cost", "833,815.85 TWD"),
+        ("Additional historical funding", "65,938.05 TWD"),
+        ("Estimated transfer fees", "4,973.90 TWD"),
+        ("Remaining savings", "100,246.10 TWD"),
+    ],
+)
+def test_funding_reference_metrics(app, label, expected):
+    load(app)
+    assert metrics(app)[label] == expected
+
+
+@pytest.mark.parametrize(
+    "widget,value,label,expected",
+    [
+        (
+            "Funding payment (USD)",
+            30000.0,
+            "Latest total funding cost",
+            "999,671.00 TWD",
+        ),
+        (
+            "Funding provider markup (%)",
+            1.0,
+            "Latest total funding cost",
+            "904,227.80 TWD",
+        ),
+        (
+            "Funding fixed fee (TWD)",
+            0.0,
+            "Latest total funding cost",
+            "899,253.90 TWD",
+        ),
+        (
+            "Available savings (TWD)",
+            800000.0,
+            "Remaining savings",
+            "-99,753.90 TWD",
+        ),
+    ],
+)
+def test_funding_input_changes(
+    app, service, widget, value, label, expected
+):
+    load(app)
+
+    funding_widget(app, widget).set_value(value).run()
+
+    assert not app.exception
+    assert metrics(app)[label] == expected
+    assert service.build_snapshot.call_count == 1
+
+
+def test_funding_currency_switch(app, service):
+    load(app)
+
+    selector = next(
+        item for item in app.selectbox
+        if item.label == "Funding currency"
+    )
+
+    selector.set_value("JPY").run()
+
+    assert not app.exception
+
+    assert metrics(app)[
+        "Latest total funding cost"
+    ] == "4,386,915.45 JPY"
+
+    assert service.build_snapshot.call_count == 1
+
+
+def test_funding_sensitivity_table(app):
+    load(app)
+
+    assert any(
+        len(table.value) == 7
+        for table in app.table
+    )
+
+
+def test_funding_download_controls(app):
+    load(app)
+
+    labels = [
+        item.proto.label
+        for item in app.get("download_button")
+    ]
+
+    assert "Download historical funding costs (CSV)" in labels
+    assert "Download funding sensitivity (CSV)" in labels
+
+
+def test_funding_shortfall_warning(app):
+    load(app)
+
+    funding_widget(
+        app, "Available savings (TWD)"
+    ).set_value(800000.0).run()
+
+    assert any(
+        "Estimated funding shortfall" in item.value
+        for item in app.warning
+    )
+
+    assert not app.exception

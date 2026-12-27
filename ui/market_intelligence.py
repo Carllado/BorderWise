@@ -6,6 +6,7 @@ import streamlit as st
 
 from engine.market_intelligence import MarketIntelligence
 from ui.currency_intelligence import render_currency_intelligence
+from ui.funding_exposure import render_funding_exposure
 from engine.market_chart_data import fx_comparison_frame
 
 import plotly.express as px
@@ -251,24 +252,7 @@ def render_market_intelligence():
         render_currency_intelligence(snapshot)
 
     with funding:
-        st.subheader("Education Funding Exposure")
-
-        for item in snapshot.fx_indicators:
-            if item.available:
-                cost = (
-                    item.latest_value
-                    * snapshot.usd_amount
-                )
-
-                st.metric(
-                    f"{item.currency} funding requirement",
-                    f"{cost:,.2f} {item.currency}",
-                )
-
-        st.caption(
-            "Reference funding requirements exclude "
-            "fees and exchange-rate spreads."
-        )
+        render_funding_exposure(snapshot)
 
     with economy:
         st.subheader("US Macroeconomic Conditions")
