@@ -409,3 +409,77 @@ def test_unavailable_data_not_fabricated(environment):
         assert item.exposure is None
         assert item.yoy_inflation_pct is None
         assert item.change_basis_points is None
+
+
+def test_snapshot_fx_history(snapshot):
+    item = snapshot.get("DEXTAUS")
+
+    assert len(item.history) == 32
+    assert item.history[-1][0] == item.latest_date
+    assert item.history[-1][1] == item.latest_value
+
+
+def test_snapshot_rolling_history(snapshot):
+    item = snapshot.get("DEXTAUS")
+
+    assert len(item.rolling_volatility_history) == 2
+
+    assert item.rolling_volatility_history[-1][1] == (
+        item.rolling_volatility_pct
+    )
+
+
+def test_snapshot_inflation_history(snapshot):
+    item = snapshot.get("CPIAUCSL")
+
+    assert len(item.inflation_history) == 1
+
+    assert item.inflation_history[-1][1] == (
+        item.yoy_inflation_pct
+    )
+
+
+def test_snapshot_rate_change_history(snapshot):
+    item = snapshot.get("FEDFUNDS")
+
+    assert len(item.rate_change_history) == 1
+
+    assert item.rate_change_history[-1][1] == (
+        item.change_basis_points
+    )
+
+
+def test_snapshot_unavailable_history(environment):
+    intelligence, client, factory, *_ = environment
+
+    factory.side_effect = FredConnectionError(
+        "Simulated outage"
+    )
+
+    result = intelligence.build_snapshot(START, END)
+
+    for item in result.indicators:
+        assert item.history == ()
+        assert item.rolling_volatility_history == ()
+        assert item.inflation_history == ()
+        assert item.rate_change_history == ()
+
+
+def test_chart_creation_no_extra_requests(environment):
+    from engine.market_chart_data import (
+        fx_comparison_frame,
+        funding_cost_frame,
+        rolling_volatility_frame,
+    )
+
+    intelligence, client, *_ = environment
+
+    result = intelligence.build_snapshot(START, END)
+
+    fx_comparison_frame(result)
+
+    for item in result.fx_indicators:
+        funding_cost_frame(item, 27000)
+        rolling_volatility_frame(item)
+
+    assert client.get_observations.call_count == 8

@@ -65,6 +65,17 @@ class IndicatorSnapshot:
 
     warnings: tuple[str, ...] = ()
 
+    history: tuple[tuple[date, float], ...] = ()
+    rolling_volatility_history: tuple[
+        tuple[date, float], ...
+    ] = ()
+    inflation_history: tuple[
+        tuple[date, float], ...
+    ] = ()
+    rate_change_history: tuple[
+        tuple[date, float], ...
+    ] = ()
+
     @property
     def is_stale(self):
         return self.source == "stale_cache"
@@ -231,6 +242,10 @@ class MarketIntelligence:
         change = None
         change_date = None
 
+        rolling_history = ()
+        inflation_history = ()
+        rate_history = ()
+
         if currency is not None:
             try:
                 exposure = funding_exposure(
@@ -249,9 +264,11 @@ class MarketIntelligence:
                 )
 
             try:
-                rolling = rolling_fx_volatility(
+                rolling_history = rolling_fx_volatility(
                     series, window=30
-                )[-1][1]
+                )
+
+                rolling = rolling_history[-1][1]
             except MarketAnalyticsError:
                 warnings.append(
                     "Insufficient rolling volatility data."
@@ -259,8 +276,12 @@ class MarketIntelligence:
 
         elif sid == "CPIAUCSL":
             try:
+                inflation_history = (
+                    year_over_year_inflation(series)
+                )
+
                 inflation_date, inflation = (
-                    year_over_year_inflation(series)[-1]
+                    inflation_history[-1]
                 )
             except MarketAnalyticsError:
                 warnings.append(
@@ -269,9 +290,11 @@ class MarketIntelligence:
 
         else:
             try:
-                change_date, change = (
-                    rate_change_basis_points(series)[-1]
+                rate_history = (
+                    rate_change_basis_points(series)
                 )
+
+                change_date, change = rate_history[-1]
             except MarketAnalyticsError:
                 warnings.append(
                     "Historical rate change unavailable."
@@ -307,4 +330,11 @@ class MarketIntelligence:
             change_basis_points=change,
             change_date=change_date,
             warnings=tuple(warnings),
+            history=tuple(
+                (row.date, float(row.value))
+                for row in series.observations
+            ),
+            rolling_volatility_history=rolling_history,
+            inflation_history=inflation_history,
+            rate_change_history=rate_history,
         )
